@@ -1,8 +1,8 @@
 {
   "regionId": "ishikawa",
   "regionName": "石川",
-  "date": "2026-12-18",
-  "updated": "2026-12-18T09:07:13.913318+09:00",
+  "date": "2026-12-19",
+  "updated": "2026-12-19T09:02:53.850373+09:00",
   "count": 2,
   "articles": [
     {
@@ -18,7 +18,7 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XNUZOenZxTFktaG1QeUp3THZTVXhRcnNFV1FCbWhGb0ppRUVFem9mdkQ1MjFJNEo3OHdyaVNQWnRpbmw1blZFR3NSZG5XQzFfaUU2cmw4VUQwX3VHSkE?oc=5",
       "source": "Google ニュース（うるま市 石川）",
-      "date_label": "予定 12/19",
+      "date_label": "本日 00:00",
       "pub_date": "2026-12-19T00:00:00+09:00"
     }
   ]
