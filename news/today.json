@@ -1,9 +1,9 @@
 {
   "regionId": "ishikawa",
   "regionName": "石川",
-  "date": "2026-12-20",
-  "updated": "2026-12-20T08:41:49.593659+09:00",
-  "count": 2,
+  "date": "2026-12-21",
+  "updated": "2026-12-21T09:06:26.521093+09:00",
+  "count": 1,
   "articles": [
     {
       "title": "2027年元日の闘牛大会開催見送りのお知らせ",
@@ -12,14 +12,6 @@
       "source": "【公式】闘牛 in Okinawa Blog",
       "date_label": "予定 1/2",
       "pub_date": "2027-01-02T00:00:00+09:00"
-    },
-    {
-      "title": "豊昇龍・大の里ら力士がうるま市に 大相撲冬巡業、12月19・20日に石川多目的ドームで開催へ",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XNUZOenZxTFktaG1QeUp3THZTVXhRcnNFV1FCbWhGb0ppRUVFem9mdkQ1MjFJNEo3OHdyaVNQWnRpbmw1blZFR3NSZG5XQzFfaUU2cmw4VUQwX3VHSkE?oc=5",
-      "source": "Google ニュース（うるま市 石川）",
-      "date_label": "昨日 12/19",
-      "pub_date": "2026-12-19T00:00:00+09:00"
     }
   ]
 }
