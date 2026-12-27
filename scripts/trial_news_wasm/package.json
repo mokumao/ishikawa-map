@@ -1,0 +1,9 @@
+{
+  "name": "ishikawa-news-ocr-trial",
+  "private": true,
+  "dependencies": {
+    "@tesseract.js-data/eng": "1.0.0",
+    "@tesseract.js-data/jpn": "1.0.0",
+    "tesseract.js": "6.0.1"
+  }
+}
