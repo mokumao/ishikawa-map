@@ -1,15 +1,15 @@
 {
   "regionId": "ishikawa",
   "regionName": "石川",
-  "updated": "2026-12-26T09:49:34.042757+09:00",
-  "count": 555,
-  "reviewCount": 49,
+  "updated": "2026-12-27T09:18:28.545744+09:00",
+  "count": 551,
+  "reviewCount": 41,
   "statusCounts": {
     "published": 1,
-    "review": 49,
-    "rejected": 4,
-    "duplicate": 174,
-    "expired": 327
+    "review": 41,
+    "rejected": 5,
+    "duplicate": 173,
+    "expired": 331
   },
   "sourceResults": [
     {
@@ -26,10 +26,10 @@
       "name": "Google ニュース（うるま市 石川）",
       "status": "success",
       "entryCount": 100,
-      "candidateCount": 4,
+      "candidateCount": 3,
       "publishedCount": 0,
       "contentCheckedCount": 0,
-      "contentUnavailableCount": 4,
+      "contentUnavailableCount": 3,
       "error": null
     },
     {
@@ -46,13 +46,13 @@
     {
       "id": "togyu-okinawa-blog",
       "name": "【公式】闘牛 in Okinawa Blog",
-      "status": "success",
-      "entryCount": 20,
-      "candidateCount": 3,
+      "status": "error",
+      "entryCount": 0,
+      "candidateCount": 0,
       "publishedCount": 1,
-      "contentCheckedCount": 3,
+      "contentCheckedCount": 0,
       "contentUnavailableCount": 0,
-      "error": null
+      "error": "text/html; charset=iso-8859-1 is not an XML media type"
     },
     {
       "id": "google-news-ishikawa-nature",
@@ -81,10 +81,10 @@
       "name": "沖縄タイムス",
       "status": "success",
       "entryCount": 100,
-      "candidateCount": 30,
+      "candidateCount": 29,
       "publishedCount": 0,
       "contentCheckedCount": 0,
-      "contentUnavailableCount": 30,
+      "contentUnavailableCount": 29,
       "error": null
     },
     {
@@ -92,10 +92,10 @@
       "name": "琉球新報",
       "status": "success",
       "entryCount": 100,
-      "candidateCount": 9,
+      "candidateCount": 2,
       "publishedCount": 0,
       "contentCheckedCount": 0,
-      "contentUnavailableCount": 9,
+      "contentUnavailableCount": 2,
       "error": null
     },
     {
@@ -135,22 +135,22 @@
       "id": "region-facility-ishikawa-ishikawa-library",
       "name": "石川施設：石川図書館",
       "status": "success",
-      "entryCount": 9,
-      "candidateCount": 1,
+      "entryCount": 10,
+      "candidateCount": 0,
       "publishedCount": 0,
       "contentCheckedCount": 0,
-      "contentUnavailableCount": 1,
+      "contentUnavailableCount": 0,
       "error": null
     },
     {
       "id": "region-facility-ishikawa-ishikawa-hall",
       "name": "石川施設：うるま市石川会館",
       "status": "success",
-      "entryCount": 30,
-      "candidateCount": 1,
+      "entryCount": 29,
+      "candidateCount": 0,
       "publishedCount": 0,
       "contentCheckedCount": 0,
-      "contentUnavailableCount": 1,
+      "contentUnavailableCount": 0,
       "error": null
     },
     {
@@ -169,21 +169,21 @@
       "name": "石川施設：特別養護老人ホーム 楽寿園",
       "status": "success",
       "entryCount": 100,
-      "candidateCount": 6,
+      "candidateCount": 5,
       "publishedCount": 0,
       "contentCheckedCount": 0,
-      "contentUnavailableCount": 6,
+      "contentUnavailableCount": 5,
       "error": null
     },
     {
       "id": "region-facility-ishikawa-ishikawa-police-station",
       "name": "石川施設：石川警察署",
       "status": "success",
-      "entryCount": 76,
-      "candidateCount": 3,
+      "entryCount": 80,
+      "candidateCount": 4,
       "publishedCount": 0,
       "contentCheckedCount": 0,
-      "contentUnavailableCount": 3,
+      "contentUnavailableCount": 4,
       "error": null
     },
     {
@@ -268,10 +268,10 @@
       "name": "石川固有テーマ：闘牛",
       "status": "success",
       "entryCount": 100,
-      "candidateCount": 5,
+      "candidateCount": 3,
       "publishedCount": 0,
       "contentCheckedCount": 0,
-      "contentUnavailableCount": 5,
+      "contentUnavailableCount": 3,
       "error": null
     },
     {
@@ -311,11 +311,11 @@
       "id": "region-theme-ishikawa-ishikawa-area-redevelopment",
       "name": "石川固有テーマ：石川庁舎周辺・石川公園のまちづくり",
       "status": "success",
-      "entryCount": 7,
-      "candidateCount": 0,
+      "entryCount": 8,
+      "candidateCount": 1,
       "publishedCount": 0,
       "contentCheckedCount": 0,
-      "contentUnavailableCount": 0,
+      "contentUnavailableCount": 1,
       "error": null
     },
     {
@@ -333,18 +333,18 @@
       "id": "region-theme-ishikawa-ishikawa-yam-imo",
       "name": "石川固有テーマ：石川地区の山芋スーブ",
       "status": "success",
-      "entryCount": 9,
-      "candidateCount": 0,
+      "entryCount": 10,
+      "candidateCount": 1,
       "publishedCount": 0,
       "contentCheckedCount": 0,
-      "contentUnavailableCount": 0,
+      "contentUnavailableCount": 1,
       "error": null
     },
     {
       "id": "region-discovery-ishikawa-government",
       "name": "石川：行政・自治会",
       "status": "success",
-      "entryCount": 47,
+      "entryCount": 46,
       "candidateCount": 1,
       "publishedCount": 0,
       "contentCheckedCount": 0,
@@ -366,7 +366,7 @@
       "id": "region-discovery-ishikawa-public-facilities",
       "name": "石川：公共施設",
       "status": "success",
-      "entryCount": 46,
+      "entryCount": 47,
       "candidateCount": 1,
       "publishedCount": 0,
       "contentCheckedCount": 0,
@@ -388,7 +388,7 @@
       "id": "region-discovery-ishikawa-safety",
       "name": "石川：防災・安全",
       "status": "success",
-      "entryCount": 49,
+      "entryCount": 48,
       "candidateCount": 0,
       "publishedCount": 0,
       "contentCheckedCount": 0,
@@ -410,7 +410,7 @@
       "id": "region-discovery-ishikawa-transport-construction",
       "name": "石川：交通・工事",
       "status": "success",
-      "entryCount": 51,
+      "entryCount": 50,
       "candidateCount": 1,
       "publishedCount": 0,
       "contentCheckedCount": 0,
@@ -430,6 +430,201 @@
     }
   ],
   "candidates": [
+    {
+      "id": "20270131-google-news-ishikawa-cff864eb17",
+      "title": "【うるま市】石川体育館で2027年1月31日にマルシェが開催され、100円のお菓子詰め放題や10円の野菜詰め放題も行われます - 地域ニュースサイト号外NET",
+      "displayTitle": "【うるま市】石川体育館で2027年1月31日にマルシェが開催され、100円のお菓子詰め放題や10円の野菜詰め放題も行われます - 地域ニュースサイト号外NET",
+      "summary": "【うるま市】石川体育館で2027年1月31日にマルシェが開催され、100円のお菓子詰め放題や10円の野菜詰め放題も行われます 地域ニュースサイト号外NET",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2WFpVUV9SVFBsSWRPeTlzQlUxRmw4anItQURzY0J0eHFiMW05OERJMXdhNW5WWVM5T2kzU3hKZTR4NGhGSDR0V1B3RE4yWllJdjQxVC0ybVhMTzRpcEg1MS0wNE9wU1RuNVppd2VfY1JvRWs?oc=5",
+      "sourceId": "google-news-ishikawa",
+      "sourceName": "Google ニュース（うるま市 石川）",
+      "sourceType": "discovery",
+      "publishedAt": "2026-12-26T14:15:00+09:00",
+      "discoveredAt": "2026-12-27T09:18:28.545744+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+      "eventStartsAt": "2027-01-31T00:00:00+09:00",
+      "eventEndsAt": "2027-01-31T00:00:00+09:00",
+      "expiresAt": "2027-01-31T23:59:59+09:00",
+      "category": "event",
+      "localScore": 65,
+      "localEvidence": [
+        "うるま市と石川",
+        "石川"
+      ],
+      "confidence": 45,
+      "status": "duplicate",
+      "requiresReview": false,
+      "reviewReasons": [
+        "同じ内容として代表記事「【うるま市】石川体育館で2027年1月31日にマルシェが開催され、100円のお菓子詰め放題や10円の野菜詰め放題も行われます - 地域ニュースサイト号外NET」へ統合"
+      ],
+      "fingerprint": "2840f5ef23482c5a58af",
+      "articleFingerprint": "cff864eb174d12a8ed38",
+      "facilityId": null,
+      "eventMarkers": [],
+      "relatedUrls": [],
+      "duplicateOf": "20270131-region-theme-ishikawa-ishikawa-area-redevelopment-cff864eb17",
+      "contentCheck": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+        "requestedUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2WFpVUV9SVFBsSWRPeTlzQlUxRmw4anItQURzY0J0eHFiMW05OERJMXdhNW5WWVM5T2kzU3hKZTR4NGhGSDR0V1B3RE4yWllJdjQxVC0ybVhMTzRpcEg1MS0wNE9wU1RuNVppd2VfY1JvRWs?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2WFpVUV9SVFBsSWRPeTlzQlUxRmw4anItQURzY0J0eHFiMW05OERJMXdhNW5WWVM5T2kzU3hKZTR4NGhGSDR0V1B3RE4yWllJdjQxVC0ybVhMTzRpcEg1MS0wNE9wU1RuNVppd2VfY1JvRWs",
+        "pageTitle": "",
+        "matchedFacilities": [],
+        "organizer": "",
+        "error": "記事本文の主要部分を抽出できない",
+        "eventStartsAt": "2027-01-31T00:00:00+09:00",
+        "eventEndsAt": "2027-01-31T00:00:00+09:00",
+        "venue": ""
+      }
+    },
+    {
+      "id": "20270131-region-theme-ishikawa-ishikawa-area-redevelopment-cff864eb17",
+      "title": "【うるま市】石川体育館で2027年1月31日にマルシェが開催され、100円のお菓子詰め放題や10円の野菜詰め放題も行われます - 地域ニュースサイト号外NET",
+      "displayTitle": "【うるま市】石川体育館で2027年1月31日にマルシェが開催され、100円のお菓子詰め放題や10円の野菜詰め放題も行われます - 地域ニュースサイト号外NET",
+      "summary": "【うるま市】石川体育館で2027年1月31日にマルシェが開催され、100円のお菓子詰め放題や10円の野菜詰め放題も行われます 地域ニュースサイト号外NET",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2WFpVUV9SVFBsSWRPeTlzQlUxRmw4anItQURzY0J0eHFiMW05OERJMXdhNW5WWVM5T2kzU3hKZTR4NGhGSDR0V1B3RE4yWllJdjQxVC0ybVhMTzRpcEg1MS0wNE9wU1RuNVppd2VfY1JvRWs?oc=5",
+      "sourceId": "region-theme-ishikawa-ishikawa-area-redevelopment",
+      "sourceName": "石川固有テーマ：石川庁舎周辺・石川公園のまちづくり",
+      "sourceType": "discovery",
+      "publishedAt": "2026-12-26T14:15:00+09:00",
+      "discoveredAt": "2026-12-27T09:18:28.545744+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+      "eventStartsAt": "2027-01-31T00:00:00+09:00",
+      "eventEndsAt": "2027-01-31T00:00:00+09:00",
+      "expiresAt": "2027-01-31T23:59:59+09:00",
+      "category": "event",
+      "localScore": 100,
+      "localEvidence": [
+        "うるま市と石川",
+        "取得元候補：石川固有テーマ：石川庁舎周辺・石川公園のまちづくり",
+        "石川"
+      ],
+      "confidence": 45,
+      "status": "review",
+      "requiresReview": true,
+      "reviewReasons": [
+        "地域固有テーマ専用検索で発見したが、記事内の地域文脈確認が必要",
+        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
+        "石川地区・日時・情報源の自動掲載条件を満たした",
+        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
+        "同じ内容の記事3件を代表記事へ統合"
+      ],
+      "fingerprint": "2840f5ef23482c5a58af",
+      "articleFingerprint": "cff864eb174d12a8ed38",
+      "facilityId": null,
+      "eventMarkers": [],
+      "relatedUrls": [],
+      "duplicateOf": null,
+      "contentCheck": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+        "requestedUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2WFpVUV9SVFBsSWRPeTlzQlUxRmw4anItQURzY0J0eHFiMW05OERJMXdhNW5WWVM5T2kzU3hKZTR4NGhGSDR0V1B3RE4yWllJdjQxVC0ybVhMTzRpcEg1MS0wNE9wU1RuNVppd2VfY1JvRWs?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2WFpVUV9SVFBsSWRPeTlzQlUxRmw4anItQURzY0J0eHFiMW05OERJMXdhNW5WWVM5T2kzU3hKZTR4NGhGSDR0V1B3RE4yWllJdjQxVC0ybVhMTzRpcEg1MS0wNE9wU1RuNVppd2VfY1JvRWs",
+        "pageTitle": "",
+        "matchedFacilities": [],
+        "organizer": "",
+        "error": "記事本文の主要部分を抽出できない",
+        "eventStartsAt": "2027-01-31T00:00:00+09:00",
+        "eventEndsAt": "2027-01-31T00:00:00+09:00",
+        "venue": ""
+      },
+      "relatedCount": 3
+    },
+    {
+      "id": "20270131-region-discovery-ishikawa-events-culture-cff864eb17",
+      "title": "【うるま市】石川体育館で2027年1月31日にマルシェが開催され、100円のお菓子詰め放題や10円の野菜詰め放題も行われます - 地域ニュースサイト号外NET",
+      "displayTitle": "【うるま市】石川体育館で2027年1月31日にマルシェが開催され、100円のお菓子詰め放題や10円の野菜詰め放題も行われます - 地域ニュースサイト号外NET",
+      "summary": "【うるま市】石川体育館で2027年1月31日にマルシェが開催され、100円のお菓子詰め放題や10円の野菜詰め放題も行われます 地域ニュースサイト号外NET",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2WFpVUV9SVFBsSWRPeTlzQlUxRmw4anItQURzY0J0eHFiMW05OERJMXdhNW5WWVM5T2kzU3hKZTR4NGhGSDR0V1B3RE4yWllJdjQxVC0ybVhMTzRpcEg1MS0wNE9wU1RuNVppd2VfY1JvRWs?oc=5",
+      "sourceId": "region-discovery-ishikawa-events-culture",
+      "sourceName": "石川：催し・祭り・文化",
+      "sourceType": "discovery",
+      "publishedAt": "2026-12-26T14:15:00+09:00",
+      "discoveredAt": "2026-12-27T09:18:28.545744+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+      "eventStartsAt": "2027-01-31T00:00:00+09:00",
+      "eventEndsAt": "2027-01-31T00:00:00+09:00",
+      "expiresAt": "2027-01-31T23:59:59+09:00",
+      "category": "event",
+      "localScore": 65,
+      "localEvidence": [
+        "うるま市と石川",
+        "石川"
+      ],
+      "confidence": 45,
+      "status": "duplicate",
+      "requiresReview": false,
+      "reviewReasons": [
+        "同じ内容として代表記事「【うるま市】石川体育館で2027年1月31日にマルシェが開催され、100円のお菓子詰め放題や10円の野菜詰め放題も行われます - 地域ニュースサイト号外NET」へ統合"
+      ],
+      "fingerprint": "2840f5ef23482c5a58af",
+      "articleFingerprint": "cff864eb174d12a8ed38",
+      "facilityId": null,
+      "eventMarkers": [],
+      "relatedUrls": [],
+      "duplicateOf": "20270131-region-theme-ishikawa-ishikawa-area-redevelopment-cff864eb17",
+      "contentCheck": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+        "requestedUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2WFpVUV9SVFBsSWRPeTlzQlUxRmw4anItQURzY0J0eHFiMW05OERJMXdhNW5WWVM5T2kzU3hKZTR4NGhGSDR0V1B3RE4yWllJdjQxVC0ybVhMTzRpcEg1MS0wNE9wU1RuNVppd2VfY1JvRWs?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2WFpVUV9SVFBsSWRPeTlzQlUxRmw4anItQURzY0J0eHFiMW05OERJMXdhNW5WWVM5T2kzU3hKZTR4NGhGSDR0V1B3RE4yWllJdjQxVC0ybVhMTzRpcEg1MS0wNE9wU1RuNVppd2VfY1JvRWs",
+        "pageTitle": "",
+        "matchedFacilities": [],
+        "organizer": "",
+        "error": "記事本文の主要部分を抽出できない",
+        "eventStartsAt": "2027-01-31T00:00:00+09:00",
+        "eventEndsAt": "2027-01-31T00:00:00+09:00",
+        "venue": ""
+      }
+    },
+    {
+      "id": "20270131-region-discovery-ishikawa-public-facilities-cff864eb17",
+      "title": "【うるま市】石川体育館で2027年1月31日にマルシェが開催され、100円のお菓子詰め放題や10円の野菜詰め放題も行われます - 地域ニュースサイト号外NET",
+      "displayTitle": "【うるま市】石川体育館で2027年1月31日にマルシェが開催され、100円のお菓子詰め放題や10円の野菜詰め放題も行われます - 地域ニュースサイト号外NET",
+      "summary": "【うるま市】石川体育館で2027年1月31日にマルシェが開催され、100円のお菓子詰め放題や10円の野菜詰め放題も行われます 地域ニュースサイト号外NET",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2WFpVUV9SVFBsSWRPeTlzQlUxRmw4anItQURzY0J0eHFiMW05OERJMXdhNW5WWVM5T2kzU3hKZTR4NGhGSDR0V1B3RE4yWllJdjQxVC0ybVhMTzRpcEg1MS0wNE9wU1RuNVppd2VfY1JvRWs?oc=5",
+      "sourceId": "region-discovery-ishikawa-public-facilities",
+      "sourceName": "石川：公共施設",
+      "sourceType": "discovery",
+      "publishedAt": "2026-12-26T14:15:00+09:00",
+      "discoveredAt": "2026-12-27T09:18:28.545744+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+      "eventStartsAt": "2027-01-31T00:00:00+09:00",
+      "eventEndsAt": "2027-01-31T00:00:00+09:00",
+      "expiresAt": "2027-01-31T23:59:59+09:00",
+      "category": "event",
+      "localScore": 65,
+      "localEvidence": [
+        "うるま市と石川",
+        "石川"
+      ],
+      "confidence": 45,
+      "status": "duplicate",
+      "requiresReview": false,
+      "reviewReasons": [
+        "同じ内容として代表記事「【うるま市】石川体育館で2027年1月31日にマルシェが開催され、100円のお菓子詰め放題や10円の野菜詰め放題も行われます - 地域ニュースサイト号外NET」へ統合"
+      ],
+      "fingerprint": "2840f5ef23482c5a58af",
+      "articleFingerprint": "cff864eb174d12a8ed38",
+      "facilityId": null,
+      "eventMarkers": [],
+      "relatedUrls": [],
+      "duplicateOf": "20270131-region-theme-ishikawa-ishikawa-area-redevelopment-cff864eb17",
+      "contentCheck": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+        "requestedUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2WFpVUV9SVFBsSWRPeTlzQlUxRmw4anItQURzY0J0eHFiMW05OERJMXdhNW5WWVM5T2kzU3hKZTR4NGhGSDR0V1B3RE4yWllJdjQxVC0ybVhMTzRpcEg1MS0wNE9wU1RuNVppd2VfY1JvRWs?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2WFpVUV9SVFBsSWRPeTlzQlUxRmw4anItQURzY0J0eHFiMW05OERJMXdhNW5WWVM5T2kzU3hKZTR4NGhGSDR0V1B3RE4yWllJdjQxVC0ybVhMTzRpcEg1MS0wNE9wU1RuNVppd2VfY1JvRWs",
+        "pageTitle": "",
+        "matchedFacilities": [],
+        "organizer": "",
+        "error": "記事本文の主要部分を抽出できない",
+        "eventStartsAt": "2027-01-31T00:00:00+09:00",
+        "eventEndsAt": "2027-01-31T00:00:00+09:00",
+        "venue": ""
+      }
+    },
     {
       "id": "20270117-ryukyu-shimpo-f25a6aa5aa",
       "title": "スタート＆ゴールは「ひんぷんガジュマル」 絶景走る「名護チャレンジラン」募集 1月17日開催 沖縄 - 琉球新報デジタル",
@@ -666,8 +861,8 @@
       "relatedUrls": [
         "https://www.lequio-tourist.okinawa/travel_03.php",
         "https://togyu.ti-da.net/e13196606.html",
-        "https://togyu.ti-da.net/e13196604.html",
         "https://togyu.ti-da.net/e13186752.html",
+        "https://togyu.ti-da.net/e13196604.html",
         "https://togyu.ti-da.net/e13188445.html",
         "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00dnhUSVBTa295eEtWU2NlSWE5eVhja2dsNWFZVVhsQ1h3dW1hRmV5RjlqRTk4NG81LXA4azdPRXA4Y21OYWk0NWJXWDdXUkxZU0JhMDlrMFFjRmVfSXc?oc=5",
         "https://togyu.ti-da.net/e13184827.html"
@@ -791,6 +986,348 @@
       }
     },
     {
+      "id": "20261227-okinawa-times-a50814f859",
+      "title": "［大弦小弦］ロマンと絆を生む山芋スーブ - 沖縄タイムス社",
+      "displayTitle": "[大弦小弦]ロマンと絆を生む山芋スーブ",
+      "summary": "［大弦小弦］ロマンと絆を生む山芋スーブ 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jcUxKbVFTWDdYdW5EaUs4UU5iMzZtQ1ZTZ2N6LWFXazhVQVRsN0NYYTVXaDVCZDdXUTFYeFpzS0xVVzVaTE8wbjR3NjBLYVh1blZqckpuRjlaYUUtNmc?oc=5",
+      "sourceId": "okinawa-times",
+      "sourceName": "沖縄タイムス",
+      "sourceType": "media",
+      "publishedAt": "2026-12-27T05:40:00+09:00",
+      "discoveredAt": "2026-12-27T09:18:28.545744+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "expiresAt": "2027-01-03T23:59:59+09:00",
+      "category": "news",
+      "localScore": 0,
+      "localEvidence": [],
+      "confidence": 65,
+      "status": "review",
+      "requiresReview": true,
+      "reviewReasons": [
+        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
+        "石川地区との関連根拠が不足",
+        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
+        "同じ内容の記事1件を代表記事へ統合"
+      ],
+      "fingerprint": "00debf64d6969ff529d4",
+      "articleFingerprint": "a50814f859bf00f50afd",
+      "facilityId": null,
+      "eventMarkers": [],
+      "relatedUrls": [],
+      "duplicateOf": null,
+      "contentCheck": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jcUxKbVFTWDdYdW5EaUs4UU5iMzZtQ1ZTZ2N6LWFXazhVQVRsN0NYYTVXaDVCZDdXUTFYeFpzS0xVVzVaTE8wbjR3NjBLYVh1blZqckpuRjlaYUUtNmc?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jcUxKbVFTWDdYdW5EaUs4UU5iMzZtQ1ZTZ2N6LWFXazhVQVRsN0NYYTVXaDVCZDdXUTFYeFpzS0xVVzVaTE8wbjR3NjBLYVh1blZqckpuRjlaYUUtNmc",
+        "pageTitle": "",
+        "matchedFacilities": [],
+        "organizer": "",
+        "error": "記事本文の主要部分を抽出できない",
+        "eventStartsAt": null,
+        "eventEndsAt": null,
+        "venue": ""
+      },
+      "relatedCount": 1
+    },
+    {
+      "id": "20261227-region-theme-ishikawa-ishikawa-yam-imo-a50814f859",
+      "title": "［大弦小弦］ロマンと絆を生む山芋スーブ - 沖縄タイムス社",
+      "displayTitle": "[大弦小弦]ロマンと絆を生む山芋スーブ",
+      "summary": "［大弦小弦］ロマンと絆を生む山芋スーブ 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jcUxKbVFTWDdYdW5EaUs4UU5iMzZtQ1ZTZ2N6LWFXazhVQVRsN0NYYTVXaDVCZDdXUTFYeFpzS0xVVzVaTE8wbjR3NjBLYVh1blZqckpuRjlaYUUtNmc?oc=5",
+      "sourceId": "region-theme-ishikawa-ishikawa-yam-imo",
+      "sourceName": "石川固有テーマ：石川地区の山芋スーブ",
+      "sourceType": "discovery",
+      "publishedAt": "2026-12-27T05:40:00+09:00",
+      "discoveredAt": "2026-12-27T09:18:28.545744+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "expiresAt": "2027-01-03T23:59:59+09:00",
+      "category": "news",
+      "localScore": 35,
+      "localEvidence": [
+        "取得元候補：石川固有テーマ：石川地区の山芋スーブ"
+      ],
+      "confidence": 45,
+      "status": "duplicate",
+      "requiresReview": false,
+      "reviewReasons": [
+        "同じ内容として代表記事「[大弦小弦]ロマンと絆を生む山芋スーブ」へ統合"
+      ],
+      "fingerprint": "00debf64d6969ff529d4",
+      "articleFingerprint": "a50814f859bf00f50afd",
+      "facilityId": null,
+      "eventMarkers": [],
+      "relatedUrls": [],
+      "duplicateOf": "20261227-okinawa-times-a50814f859",
+      "contentCheck": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jcUxKbVFTWDdYdW5EaUs4UU5iMzZtQ1ZTZ2N6LWFXazhVQVRsN0NYYTVXaDVCZDdXUTFYeFpzS0xVVzVaTE8wbjR3NjBLYVh1blZqckpuRjlaYUUtNmc?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jcUxKbVFTWDdYdW5EaUs4UU5iMzZtQ1ZTZ2N6LWFXazhVQVRsN0NYYTVXaDVCZDdXUTFYeFpzS0xVVzVaTE8wbjR3NjBLYVh1blZqckpuRjlaYUUtNmc",
+        "pageTitle": "",
+        "matchedFacilities": [],
+        "organizer": "",
+        "error": "記事本文の主要部分を抽出できない",
+        "eventStartsAt": null,
+        "eventEndsAt": null,
+        "venue": ""
+      }
+    },
+    {
+      "id": "20261227-okinawa-times-79d5a2f70e",
+      "title": "先進校でICT授業体験 兵庫で研修 3Dプリンター技術学ぶ 浦添商高生6人 - 沖縄タイムス社",
+      "displayTitle": "先進校でICT授業体験 兵庫で研修 3Dプリンター技術学ぶ 浦添商高生6人",
+      "summary": "先進校でICT授業体験 兵庫で研修 3Dプリンター技術学ぶ 浦添商高生6人 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Mb1EzTDRQWUdJb3VkT1cycXlXeEhMRGdDQThYcnJ3b1ZDNnY5amZuNENEMVJEa0c1RDZVaUxacThmTGYzbDlQb1pWaXhkRGo2QnF2NnJaTXE5OXFHUFE?oc=5",
+      "sourceId": "okinawa-times",
+      "sourceName": "沖縄タイムス",
+      "sourceType": "media",
+      "publishedAt": "2026-12-27T04:00:00+09:00",
+      "discoveredAt": "2026-12-27T09:18:28.545744+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "expiresAt": "2027-01-03T23:59:59+09:00",
+      "category": "news",
+      "localScore": 0,
+      "localEvidence": [],
+      "confidence": 65,
+      "status": "review",
+      "requiresReview": true,
+      "reviewReasons": [
+        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
+        "石川地区との関連根拠が不足",
+        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+      ],
+      "fingerprint": "3c9dbedce6cfabfa84ff",
+      "articleFingerprint": "79d5a2f70e119b28a4b2",
+      "facilityId": null,
+      "eventMarkers": [],
+      "relatedUrls": [],
+      "duplicateOf": null,
+      "contentCheck": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Mb1EzTDRQWUdJb3VkT1cycXlXeEhMRGdDQThYcnJ3b1ZDNnY5amZuNENEMVJEa0c1RDZVaUxacThmTGYzbDlQb1pWaXhkRGo2QnF2NnJaTXE5OXFHUFE?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Mb1EzTDRQWUdJb3VkT1cycXlXeEhMRGdDQThYcnJ3b1ZDNnY5amZuNENEMVJEa0c1RDZVaUxacThmTGYzbDlQb1pWaXhkRGo2QnF2NnJaTXE5OXFHUFE",
+        "pageTitle": "",
+        "matchedFacilities": [],
+        "organizer": "",
+        "error": "記事本文の主要部分を抽出できない",
+        "eventStartsAt": null,
+        "eventEndsAt": null,
+        "venue": ""
+      },
+      "relatedCount": 0
+    },
+    {
+      "id": "20261227-okinawa-times-bd865fc802",
+      "title": "沖水惜敗 8強逃す 全国高校バスケ ウインターカップ - 沖縄タイムス社",
+      "displayTitle": "沖水惜敗 8強逃す 全国高校バスケ ウインターカップ",
+      "summary": "沖水惜敗 8強逃す 全国高校バスケ ウインターカップ 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11X1drNG5JRlphZExyX3VWM1ZBTVlFWUlWUEZEUHRwaHRtR3EzbmRQdnlBbzVoZmp2eGNBR1c0MzlBWTYtUmJZeVltanNKWEZWT1ZoT3A1cjBiTjNjTmc?oc=5",
+      "sourceId": "okinawa-times",
+      "sourceName": "沖縄タイムス",
+      "sourceType": "media",
+      "publishedAt": "2026-12-27T04:00:00+09:00",
+      "discoveredAt": "2026-12-27T09:18:28.545744+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "expiresAt": "2027-01-03T23:59:59+09:00",
+      "category": "news",
+      "localScore": 0,
+      "localEvidence": [],
+      "confidence": 65,
+      "status": "review",
+      "requiresReview": true,
+      "reviewReasons": [
+        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
+        "石川地区との関連根拠が不足",
+        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+      ],
+      "fingerprint": "ca74cfd6e0c670c3f881",
+      "articleFingerprint": "bd865fc8028b04b14369",
+      "facilityId": null,
+      "eventMarkers": [],
+      "relatedUrls": [],
+      "duplicateOf": null,
+      "contentCheck": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11X1drNG5JRlphZExyX3VWM1ZBTVlFWUlWUEZEUHRwaHRtR3EzbmRQdnlBbzVoZmp2eGNBR1c0MzlBWTYtUmJZeVltanNKWEZWT1ZoT3A1cjBiTjNjTmc?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11X1drNG5JRlphZExyX3VWM1ZBTVlFWUlWUEZEUHRwaHRtR3EzbmRQdnlBbzVoZmp2eGNBR1c0MzlBWTYtUmJZeVltanNKWEZWT1ZoT3A1cjBiTjNjTmc",
+        "pageTitle": "",
+        "matchedFacilities": [],
+        "organizer": "",
+        "error": "記事本文の主要部分を抽出できない",
+        "eventStartsAt": null,
+        "eventEndsAt": null,
+        "venue": ""
+      },
+      "relatedCount": 0
+    },
+    {
+      "id": "20261227-google-news-ishikawa-1a9573d342",
+      "title": "山城さんカジマヤー祝福 「母が生きた105歳まで長生き」 うるま市石川 ちゃーがんじゅー 地域でお祝い - 沖縄タイムス社",
+      "displayTitle": "山城さんカジマヤー祝福 「母が生きた105歳まで長生き」 うるま市石川 ちゃーがんじゅー 地域でお祝い",
+      "summary": "山城さんカジマヤー祝福 「母が生きた105歳まで長生き」 うるま市石川 ちゃーがんじゅー 地域でお祝い 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wLThuQzZoQkdQdTJ0YV9CeWVBZV92ZWx0TGpQYmUzN2lrMDQ2bWJvS0x1UjFBZjRvOHZuVHQycWRvdUpQMHFudzZmaS1Pd21EVVVheVUyR1ZpMnRFLVE?oc=5",
+      "sourceId": "google-news-ishikawa",
+      "sourceName": "Google ニュース（うるま市 石川）",
+      "sourceType": "discovery",
+      "publishedAt": "2026-12-27T03:57:00+09:00",
+      "discoveredAt": "2026-12-27T09:18:28.545744+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "expiresAt": "2027-01-03T23:59:59+09:00",
+      "category": "news",
+      "localScore": 100,
+      "localEvidence": [
+        "うるま市石川",
+        "うるま市と石川",
+        "石川",
+        "山城"
+      ],
+      "confidence": 45,
+      "status": "duplicate",
+      "requiresReview": false,
+      "reviewReasons": [
+        "同じ内容として代表記事「山城さんカジマヤー祝福 「母が生きた105歳まで長生き」 うるま市石川 ちゃーがんじゅー 地域でお祝い」へ統合"
+      ],
+      "fingerprint": "f235320b67140a344cc0",
+      "articleFingerprint": "1a9573d342a6d43635b0",
+      "facilityId": null,
+      "eventMarkers": [],
+      "relatedUrls": [],
+      "duplicateOf": "20261227-okinawa-times-1a9573d342",
+      "contentCheck": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wLThuQzZoQkdQdTJ0YV9CeWVBZV92ZWx0TGpQYmUzN2lrMDQ2bWJvS0x1UjFBZjRvOHZuVHQycWRvdUpQMHFudzZmaS1Pd21EVVVheVUyR1ZpMnRFLVE?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wLThuQzZoQkdQdTJ0YV9CeWVBZV92ZWx0TGpQYmUzN2lrMDQ2bWJvS0x1UjFBZjRvOHZuVHQycWRvdUpQMHFudzZmaS1Pd21EVVVheVUyR1ZpMnRFLVE",
+        "pageTitle": "",
+        "matchedFacilities": [],
+        "organizer": "",
+        "error": "記事本文の主要部分を抽出できない",
+        "eventStartsAt": null,
+        "eventEndsAt": null,
+        "venue": ""
+      }
+    },
+    {
+      "id": "20261227-okinawa-times-1a9573d342",
+      "title": "山城さんカジマヤー祝福 「母が生きた105歳まで長生き」 うるま市石川 ちゃーがんじゅー 地域でお祝い - 沖縄タイムス社",
+      "displayTitle": "山城さんカジマヤー祝福 「母が生きた105歳まで長生き」 うるま市石川 ちゃーがんじゅー 地域でお祝い",
+      "summary": "山城さんカジマヤー祝福 「母が生きた105歳まで長生き」 うるま市石川 ちゃーがんじゅー 地域でお祝い 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wLThuQzZoQkdQdTJ0YV9CeWVBZV92ZWx0TGpQYmUzN2lrMDQ2bWJvS0x1UjFBZjRvOHZuVHQycWRvdUpQMHFudzZmaS1Pd21EVVVheVUyR1ZpMnRFLVE?oc=5",
+      "sourceId": "okinawa-times",
+      "sourceName": "沖縄タイムス",
+      "sourceType": "media",
+      "publishedAt": "2026-12-27T03:57:00+09:00",
+      "discoveredAt": "2026-12-27T09:18:28.545744+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "expiresAt": "2027-01-03T23:59:59+09:00",
+      "category": "news",
+      "localScore": 100,
+      "localEvidence": [
+        "うるま市石川",
+        "うるま市と石川",
+        "石川",
+        "山城"
+      ],
+      "confidence": 65,
+      "status": "review",
+      "requiresReview": true,
+      "reviewReasons": [
+        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
+        "石川地区・日時・情報源の自動掲載条件を満たした",
+        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
+        "同じ内容の記事1件を代表記事へ統合"
+      ],
+      "fingerprint": "f235320b67140a344cc0",
+      "articleFingerprint": "1a9573d342a6d43635b0",
+      "facilityId": null,
+      "eventMarkers": [],
+      "relatedUrls": [],
+      "duplicateOf": null,
+      "contentCheck": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wLThuQzZoQkdQdTJ0YV9CeWVBZV92ZWx0TGpQYmUzN2lrMDQ2bWJvS0x1UjFBZjRvOHZuVHQycWRvdUpQMHFudzZmaS1Pd21EVVVheVUyR1ZpMnRFLVE?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wLThuQzZoQkdQdTJ0YV9CeWVBZV92ZWx0TGpQYmUzN2lrMDQ2bWJvS0x1UjFBZjRvOHZuVHQycWRvdUpQMHFudzZmaS1Pd21EVVVheVUyR1ZpMnRFLVE",
+        "pageTitle": "",
+        "matchedFacilities": [],
+        "organizer": "",
+        "error": "記事本文の主要部分を抽出できない",
+        "eventStartsAt": null,
+        "eventEndsAt": null,
+        "venue": ""
+      },
+      "relatedCount": 1
+    },
+    {
+      "id": "20261227-okinawa-times-0b02d2600b",
+      "title": "カマラーダ 予選L2敗 サッカー全国U12 - 沖縄タイムス社",
+      "displayTitle": "カマラーダ 予選L2敗 サッカー全国U12",
+      "summary": "カマラーダ 予選L2敗 サッカー全国U12 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aTWZFZGRKcnd0elB3Vjd5VUliWlEwYUN2bUw2eVVZTEJveHRGNjF2M0doNlQxazAtdTZJdmdLT2J0Z191N0JjN2dGTVhYSEM1cUhfQXlPQ1gtS3JRbEE?oc=5",
+      "sourceId": "okinawa-times",
+      "sourceName": "沖縄タイムス",
+      "sourceType": "media",
+      "publishedAt": "2026-12-27T03:57:00+09:00",
+      "discoveredAt": "2026-12-27T09:18:28.545744+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "expiresAt": "2027-01-03T23:59:59+09:00",
+      "category": "news",
+      "localScore": 0,
+      "localEvidence": [],
+      "confidence": 65,
+      "status": "review",
+      "requiresReview": true,
+      "reviewReasons": [
+        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
+        "石川地区との関連根拠が不足",
+        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+      ],
+      "fingerprint": "b7211d8ac9e21f3cc9ba",
+      "articleFingerprint": "0b02d2600b0c3e8987bf",
+      "facilityId": null,
+      "eventMarkers": [],
+      "relatedUrls": [],
+      "duplicateOf": null,
+      "contentCheck": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aTWZFZGRKcnd0elB3Vjd5VUliWlEwYUN2bUw2eVVZTEJveHRGNjF2M0doNlQxazAtdTZJdmdLT2J0Z191N0JjN2dGTVhYSEM1cUhfQXlPQ1gtS3JRbEE?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aTWZFZGRKcnd0elB3Vjd5VUliWlEwYUN2bUw2eVVZTEJveHRGNjF2M0doNlQxazAtdTZJdmdLT2J0Z191N0JjN2dGTVhYSEM1cUhfQXlPQ1gtS3JRbEE",
+        "pageTitle": "",
+        "matchedFacilities": [],
+        "organizer": "",
+        "error": "記事本文の主要部分を抽出できない",
+        "eventStartsAt": null,
+        "eventEndsAt": null,
+        "venue": ""
+      },
+      "relatedCount": 0
+    },
+    {
       "id": "20261227-uruma-official-bullfighting-59dc7a8c21",
       "title": "石川多目的ドーム 観光闘牛の開催日程（次回2026年12月27日）",
       "displayTitle": "石川多目的ドーム 観光闘牛の開催日程(次回2026年12月27日)",
@@ -801,7 +1338,7 @@
       "sourceType": "official",
       "publishedAt": "2026-05-19T12:00:00+09:00",
       "discoveredAt": "2026-11-15T09:39:24.644551+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": "2026-12-27T00:00:00+09:00",
       "eventEndsAt": "2027-03-20T00:00:00+09:00",
       "expiresAt": "2027-03-20T23:59:59+09:00",
@@ -832,7 +1369,7 @@
       "duplicateOf": "20270102-togyu-okinawa-blog-6fd5470c7a",
       "contentCheck": {
         "status": "checked",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://www.city.uruma.lg.jp/1007003000/contents/1408.html",
         "finalUrl": "https://www.lequio-tourist.okinawa/travel_03.php",
         "pageTitle": "観光闘牛開催日程",
@@ -848,6 +1385,295 @@
       "scheduleGroup": "tourist-bullfighting-calendar"
     },
     {
+      "id": "20261226-okinawa-times-75ab78f8d0",
+      "title": "幼い頃の恩ずっと忘れず 漁師の勝っちゃん 魚でお礼【映画が好きで良かった・宮島真一】 - 沖縄タイムス社",
+      "displayTitle": "幼い頃の恩ずっと忘れず 漁師の勝っちゃん 魚でお礼【映画が好きで良かった・宮島真一】",
+      "summary": "幼い頃の恩ずっと忘れず 漁師の勝っちゃん 魚でお礼【映画が好きで良かった・宮島真一】 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zdExOWkdveTFNcUNORUZJdzctTUZMa3FqdnJfams0V3V3ZXBuQXZHd05qZ1hpYnJHbUxLcktwYUpmR0ZXMWdEY2VvSmQwbkVuR3N6NWN0ZTNRb2x5aFE?oc=5",
+      "sourceId": "okinawa-times",
+      "sourceName": "沖縄タイムス",
+      "sourceType": "media",
+      "publishedAt": "2026-12-26T21:04:00+09:00",
+      "discoveredAt": "2026-12-27T09:18:28.545744+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "expiresAt": "2027-01-02T23:59:59+09:00",
+      "category": "news",
+      "localScore": 0,
+      "localEvidence": [],
+      "confidence": 65,
+      "status": "review",
+      "requiresReview": true,
+      "reviewReasons": [
+        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
+        "石川地区との関連根拠が不足",
+        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+      ],
+      "fingerprint": "8f0c40d04b48bfe172e9",
+      "articleFingerprint": "75ab78f8d04d9416692c",
+      "facilityId": null,
+      "eventMarkers": [],
+      "relatedUrls": [],
+      "duplicateOf": null,
+      "contentCheck": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zdExOWkdveTFNcUNORUZJdzctTUZMa3FqdnJfams0V3V3ZXBuQXZHd05qZ1hpYnJHbUxLcktwYUpmR0ZXMWdEY2VvSmQwbkVuR3N6NWN0ZTNRb2x5aFE?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zdExOWkdveTFNcUNORUZJdzctTUZMa3FqdnJfams0V3V3ZXBuQXZHd05qZ1hpYnJHbUxLcktwYUpmR0ZXMWdEY2VvSmQwbkVuR3N6NWN0ZTNRb2x5aFE",
+        "pageTitle": "",
+        "matchedFacilities": [],
+        "organizer": "",
+        "error": "記事本文の主要部分を抽出できない",
+        "eventStartsAt": null,
+        "eventEndsAt": null,
+        "venue": ""
+      },
+      "relatedCount": 0
+    },
+    {
+      "id": "20261226-okinawa-times-9da26a1e5b",
+      "title": "大阪で広域避難者団体発足 能登地震、交流や情報共有 - 沖縄タイムス社",
+      "displayTitle": "大阪で広域避難者団体発足 能登地震、交流や情報共有",
+      "summary": "大阪で広域避難者団体発足 能登地震、交流や情報共有 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ObkpyMWg0bjA2NGpCTDZna0hlLXRGODZnbVVMcHhobkU2VXYyQ2xvWkd0SU1mazZPNDBsbzV0Tk4tZERjdVpxM2drNWY3RThlVWxaWmxZZzVnVFFvQ0E?oc=5",
+      "sourceId": "okinawa-times",
+      "sourceName": "沖縄タイムス",
+      "sourceType": "media",
+      "publishedAt": "2026-12-26T17:34:40+09:00",
+      "discoveredAt": "2026-12-27T09:18:28.545744+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "expiresAt": "2027-01-02T23:59:59+09:00",
+      "category": "news",
+      "localScore": 0,
+      "localEvidence": [],
+      "confidence": 65,
+      "status": "rejected",
+      "requiresReview": false,
+      "reviewReasons": [
+        "対象外地域との一致を検出",
+        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
+        "石川地区との関連根拠が不足",
+        "石川地区との関連根拠が基準未満のため自動除外",
+        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない"
+      ],
+      "fingerprint": "965e75358714b7c30696",
+      "articleFingerprint": "9da26a1e5ba190faafe9",
+      "facilityId": null,
+      "eventMarkers": [],
+      "relatedUrls": [],
+      "duplicateOf": null,
+      "contentCheck": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ObkpyMWg0bjA2NGpCTDZna0hlLXRGODZnbVVMcHhobkU2VXYyQ2xvWkd0SU1mazZPNDBsbzV0Tk4tZERjdVpxM2drNWY3RThlVWxaWmxZZzVnVFFvQ0E?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ObkpyMWg0bjA2NGpCTDZna0hlLXRGODZnbVVMcHhobkU2VXYyQ2xvWkd0SU1mazZPNDBsbzV0Tk4tZERjdVpxM2drNWY3RThlVWxaWmxZZzVnVFFvQ0E",
+        "pageTitle": "",
+        "matchedFacilities": [],
+        "organizer": "",
+        "error": "記事本文の主要部分を抽出できない",
+        "eventStartsAt": null,
+        "eventEndsAt": null,
+        "venue": ""
+      },
+      "relatedCount": 0
+    },
+    {
+      "id": "20261226-okinawa-times-ab6b06a0f4",
+      "title": "女子は京都精華など準決勝へ 全国高校バスケ第４日 - 沖縄タイムス社",
+      "displayTitle": "女子は京都精華など準決勝へ 全国高校バスケ第4日",
+      "summary": "女子は京都精華など準決勝へ 全国高校バスケ第４日 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCZUdySDBXTWxSUWVRQk9mcjJTeUpvMnZtZEV0dnhwZkMzOWs2VnByclNDYTFkQWZMeVgzWlZjTnJsaXpXX2pwUE9MRldFcVRkeTVBMVdCbDBsS0lMa2c?oc=5",
+      "sourceId": "okinawa-times",
+      "sourceName": "沖縄タイムス",
+      "sourceType": "media",
+      "publishedAt": "2026-12-26T15:28:59+09:00",
+      "discoveredAt": "2026-12-27T09:18:28.545744+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "expiresAt": "2027-01-02T23:59:59+09:00",
+      "category": "news",
+      "localScore": 0,
+      "localEvidence": [],
+      "confidence": 65,
+      "status": "review",
+      "requiresReview": true,
+      "reviewReasons": [
+        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
+        "石川地区との関連根拠が不足",
+        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+      ],
+      "fingerprint": "8eb61187fca4337fd63f",
+      "articleFingerprint": "ab6b06a0f4ddeac0b4c4",
+      "facilityId": null,
+      "eventMarkers": [],
+      "relatedUrls": [],
+      "duplicateOf": null,
+      "contentCheck": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCZUdySDBXTWxSUWVRQk9mcjJTeUpvMnZtZEV0dnhwZkMzOWs2VnByclNDYTFkQWZMeVgzWlZjTnJsaXpXX2pwUE9MRldFcVRkeTVBMVdCbDBsS0lMa2c?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCZUdySDBXTWxSUWVRQk9mcjJTeUpvMnZtZEV0dnhwZkMzOWs2VnByclNDYTFkQWZMeVgzWlZjTnJsaXpXX2pwUE9MRldFcVRkeTVBMVdCbDBsS0lMa2c",
+        "pageTitle": "",
+        "matchedFacilities": [],
+        "organizer": "",
+        "error": "記事本文の主要部分を抽出できない",
+        "eventStartsAt": null,
+        "eventEndsAt": null,
+        "venue": ""
+      },
+      "relatedCount": 0
+    },
+    {
+      "id": "20261226-okinawa-times-19ef10f41d",
+      "title": "高校ラグビー、２７日開幕 花園で５１チームが頂点争う - 沖縄タイムス社",
+      "displayTitle": "高校ラグビー、27日開幕 花園で51チームが頂点争う",
+      "summary": "高校ラグビー、２７日開幕 花園で５１チームが頂点争う 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EZ0JHbzJremFzNEV4UnNoSktJV2NmclJJQW8wVHJObVdiRW9sdWd1WXVJWnhUSEU3TldpbDJzUWRPZTFvcUdxQTN2a1psam5RSjdUUllyN0xkNzdhZ1E?oc=5",
+      "sourceId": "okinawa-times",
+      "sourceName": "沖縄タイムス",
+      "sourceType": "media",
+      "publishedAt": "2026-12-26T14:07:37+09:00",
+      "discoveredAt": "2026-12-27T09:18:28.545744+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "expiresAt": "2027-01-02T23:59:59+09:00",
+      "category": "news",
+      "localScore": 0,
+      "localEvidence": [],
+      "confidence": 65,
+      "status": "review",
+      "requiresReview": true,
+      "reviewReasons": [
+        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
+        "石川地区との関連根拠が不足",
+        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+      ],
+      "fingerprint": "a737912b7a321162dc01",
+      "articleFingerprint": "19ef10f41de00cc203be",
+      "facilityId": null,
+      "eventMarkers": [],
+      "relatedUrls": [],
+      "duplicateOf": null,
+      "contentCheck": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EZ0JHbzJremFzNEV4UnNoSktJV2NmclJJQW8wVHJObVdiRW9sdWd1WXVJWnhUSEU3TldpbDJzUWRPZTFvcUdxQTN2a1psam5RSjdUUllyN0xkNzdhZ1E?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EZ0JHbzJremFzNEV4UnNoSktJV2NmclJJQW8wVHJObVdiRW9sdWd1WXVJWnhUSEU3TldpbDJzUWRPZTFvcUdxQTN2a1psam5RSjdUUllyN0xkNzdhZ1E",
+        "pageTitle": "",
+        "matchedFacilities": [],
+        "organizer": "",
+        "error": "記事本文の主要部分を抽出できない",
+        "eventStartsAt": null,
+        "eventEndsAt": null,
+        "venue": ""
+      },
+      "relatedCount": 0
+    },
+    {
+      "id": "20261226-okinawa-times-e1ab4bbcb0",
+      "title": "【速報】沖縄水産、8強入り逃す バスケ・ウインターカップ - 沖縄タイムス社",
+      "displayTitle": "【速報】沖縄水産、8強入り逃す バスケ・ウインターカップ",
+      "summary": "【速報】沖縄水産、8強入り逃す バスケ・ウインターカップ 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MeE91bGFKWlBrQ3pXdTNDeHlPdUVKMkV6Znc1dDFBYjdyZlRpelZvRkpFZmZEUXFuU21lYnd5WVV4UWpRTDJlS1R5Ym0zdVhnQTNCWTlsSHFMZzJabGc?oc=5",
+      "sourceId": "okinawa-times",
+      "sourceName": "沖縄タイムス",
+      "sourceType": "media",
+      "publishedAt": "2026-12-26T12:41:00+09:00",
+      "discoveredAt": "2026-12-27T09:18:28.545744+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "expiresAt": "2027-01-02T23:59:59+09:00",
+      "category": "news",
+      "localScore": 0,
+      "localEvidence": [],
+      "confidence": 65,
+      "status": "review",
+      "requiresReview": true,
+      "reviewReasons": [
+        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
+        "石川地区との関連根拠が不足",
+        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+      ],
+      "fingerprint": "64a7fa89da6404ef850a",
+      "articleFingerprint": "e1ab4bbcb05b8f9d00d7",
+      "facilityId": null,
+      "eventMarkers": [],
+      "relatedUrls": [],
+      "duplicateOf": null,
+      "contentCheck": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MeE91bGFKWlBrQ3pXdTNDeHlPdUVKMkV6Znc1dDFBYjdyZlRpelZvRkpFZmZEUXFuU21lYnd5WVV4UWpRTDJlS1R5Ym0zdVhnQTNCWTlsSHFMZzJabGc?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MeE91bGFKWlBrQ3pXdTNDeHlPdUVKMkV6Znc1dDFBYjdyZlRpelZvRkpFZmZEUXFuU21lYnd5WVV4UWpRTDJlS1R5Ym0zdVhnQTNCWTlsSHFMZzJabGc",
+        "pageTitle": "",
+        "matchedFacilities": [],
+        "organizer": "",
+        "error": "記事本文の主要部分を抽出できない",
+        "eventStartsAt": null,
+        "eventEndsAt": null,
+        "venue": ""
+      },
+      "relatedCount": 0
+    },
+    {
+      "id": "20261226-okinawa-times-30f12d398c",
+      "title": "80代男性宅に侵入した疑い 在沖縄米兵の男を現行犯逮捕 リバティー制度改定後も逮捕相次ぐ - 沖縄タイムス社",
+      "displayTitle": "80代男性宅に侵入した疑い 在沖縄米兵の男を現行犯逮捕 リバティー制度改定後も逮捕相次ぐ",
+      "summary": "80代男性宅に侵入した疑い 在沖縄米兵の男を現行犯逮捕 リバティー制度改定後も逮捕相次ぐ 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4UGg0TWlNOVp1cFY1VGdoNGZxRGlrT19pRnlZWVJaM3g5N0hiaWJxLVRqTGM5eUxhRGkyVTdfczhNZ2pfTGUxTG80UDdtdnhGeGNqY1VUNHRqakFEOVE?oc=5",
+      "sourceId": "okinawa-times",
+      "sourceName": "沖縄タイムス",
+      "sourceType": "media",
+      "publishedAt": "2026-12-26T09:57:00+09:00",
+      "discoveredAt": "2026-12-27T09:18:28.545744+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "expiresAt": "2027-01-02T23:59:59+09:00",
+      "category": "news",
+      "localScore": 0,
+      "localEvidence": [],
+      "confidence": 65,
+      "status": "review",
+      "requiresReview": true,
+      "reviewReasons": [
+        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
+        "石川地区との関連根拠が不足",
+        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+      ],
+      "fingerprint": "61518e4ddf7d4e799255",
+      "articleFingerprint": "30f12d398cb53498910f",
+      "facilityId": null,
+      "eventMarkers": [],
+      "relatedUrls": [],
+      "duplicateOf": null,
+      "contentCheck": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4UGg0TWlNOVp1cFY1VGdoNGZxRGlrT19pRnlZWVJaM3g5N0hiaWJxLVRqTGM5eUxhRGkyVTdfczhNZ2pfTGUxTG80UDdtdnhGeGNqY1VUNHRqakFEOVE?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4UGg0TWlNOVp1cFY1VGdoNGZxRGlrT19pRnlZWVJaM3g5N0hiaWJxLVRqTGM5eUxhRGkyVTdfczhNZ2pfTGUxTG80UDdtdnhGeGNqY1VUNHRqakFEOVE",
+        "pageTitle": "",
+        "matchedFacilities": [],
+        "organizer": "",
+        "error": "記事本文の主要部分を抽出できない",
+        "eventStartsAt": null,
+        "eventEndsAt": null,
+        "venue": ""
+      },
+      "relatedCount": 0
+    },
+    {
       "id": "20261226-okinawa-times-d09269c949",
       "title": "故石川文洋さんのフィルム２万点 沖縄県公文書館、公開に向け準備 - 沖縄タイムス社",
       "displayTitle": "故石川文洋さんのフィルム2万点 沖縄県公文書館、公開に向け準備",
@@ -858,7 +1684,7 @@
       "sourceType": "media",
       "publishedAt": "2026-12-26T08:53:57+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2027-01-02T23:59:59+09:00",
@@ -885,7 +1711,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yTmdzOUNYcG9GS1c1UHVRTGxQeEFBZ3pFX0RwbGk0ektzTDdDbnRNVmhtN1AtNTBQdkNWU2M5NkM4djhLZHFUTnlGd0M4WUhHT3VGUzJuVGlPbzVtbFE?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yTmdzOUNYcG9GS1c1UHVRTGxQeEFBZ3pFX0RwbGk0ektzTDdDbnRNVmhtN1AtNTBQdkNWU2M5NkM4djhLZHFUTnlGd0M4WUhHT3VGUzJuVGlPbzVtbFE",
         "pageTitle": "",
@@ -909,7 +1735,7 @@
       "sourceType": "media",
       "publishedAt": "2026-12-26T08:15:00+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2027-01-02T23:59:59+09:00",
@@ -933,7 +1759,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GdzRYR1B3THRoMXB3VUdKcGdrcTluVkFjOGJyM0dIVUNEN242UkNNcVNaR2ZjNmd1bUlaaTBxZkt3dWNtT2hDOE1ZTnVRMU5PNDVySXJpM2RaUFJUY0E?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GdzRYR1B3THRoMXB3VUdKcGdrcTluVkFjOGJyM0dIVUNEN242UkNNcVNaR2ZjNmd1bUlaaTBxZkt3dWNtT2hDOE1ZTnVRMU5PNDVySXJpM2RaUFJUY0E",
         "pageTitle": "",
@@ -965,13 +1791,14 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 65,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "d85ed4f976be173e7d77",
       "articleFingerprint": "138516c374880516e0b5",
@@ -992,7 +1819,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 0
+      "relatedCount": 0,
+      "previousStatus": "review"
     },
     {
       "id": "20261226-region-facility-ishikawa-ishikawa-police-station-db96ace1f1",
@@ -1005,7 +1833,7 @@
       "sourceType": "discovery",
       "publishedAt": "2026-12-26T05:27:00+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2027-01-02T23:59:59+09:00",
@@ -1031,7 +1859,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VcFJsU3QtS0lfVjloMDlKQ3l3T0ZCdUo1T01PWXMzejM3TmdJOEJJSXN1UVZUMzlpeFQxWXFPeHB2eG56S3JIbUhFbXdFYnM?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VcFJsU3QtS0lfVjloMDlKQ3l3T0ZCdUo1T01PWXMzejM3TmdJOEJJSXN1UVZUMzlpeFQxWXFPeHB2eG56S3JIbUhFbXdFYnM",
         "pageTitle": "",
@@ -1055,7 +1883,7 @@
       "sourceType": "discovery",
       "publishedAt": "2026-12-26T05:27:00+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2027-01-02T23:59:59+09:00",
@@ -1081,7 +1909,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmRU1nTXhfaGU2dUZYZk8xMlR5M3ZaVWtfVzJsa1VnS2hhSHhraDVyNTBLWmFlaTZ6di1LZDVXWUFRenhRRXJsc3VyQQ?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmRU1nTXhfaGU2dUZYZk8xMlR5M3ZaVWtfVzJsa1VnS2hhSHhraDVyNTBLWmFlaTZ6di1LZDVXWUFRenhRRXJsc3VyQQ",
         "pageTitle": "",
@@ -1105,7 +1933,7 @@
       "sourceType": "media",
       "publishedAt": "2026-12-26T03:59:00+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2027-01-02T23:59:59+09:00",
@@ -1129,7 +1957,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DTmc1U25wMDh2MEZ2RVZqRnNKZHJFUnpIM201aTNRTExScmkyQnRsdnNHUTdIck5ETGdkS25vOXEzWDI4ODVlaDNoNktJVDZtSnNNYm1RNXRBdXJGOGc?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DTmc1U25wMDh2MEZ2RVZqRnNKZHJFUnpIM201aTNRTExScmkyQnRsdnNHUTdIck5ETGdkS25vOXEzWDI4ODVlaDNoNktJVDZtSnNNYm1RNXRBdXJGOGc",
         "pageTitle": "",
@@ -1153,7 +1981,7 @@
       "sourceType": "media",
       "publishedAt": "2026-12-25T19:17:19+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2027-01-01T23:59:59+09:00",
@@ -1178,7 +2006,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUMEU1VEwzSjZSM3NHMkphdlR0UDBCRVJBUVplNHlialI5aUk0Q0libXdFb1VzZ2hGNmlrc3ZVb1ZHWWlhdDU4cXhLS0lZRGROeWNBUkVMTEpWSThPTlE?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUMEU1VEwzSjZSM3NHMkphdlR0UDBCRVJBUVplNHlialI5aUk0Q0libXdFb1VzZ2hGNmlrc3ZVb1ZHWWlhdDU4cXhLS0lZRGROeWNBUkVMTEpWSThPTlE",
         "pageTitle": "",
@@ -1202,7 +2030,7 @@
       "sourceType": "media",
       "publishedAt": "2026-12-25T14:14:00+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2027-01-01T23:59:59+09:00",
@@ -1226,7 +2054,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrQnBGcVdBUGx1dUsyTEdiZ2FwLTR1RWFSVjFneVFNM0tyWFlqQXM5ZWJ6blJEUmVPRGhUaWxEaWZKSHQ5eXdBbkVzeGhRZFZZN2E1MUZ0ZGs3ZDkxYUE?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrQnBGcVdBUGx1dUsyTEdiZ2FwLTR1RWFSVjFneVFNM0tyWFlqQXM5ZWJ6blJEUmVPRGhUaWxEaWZKSHQ5eXdBbkVzeGhRZFZZN2E1MUZ0ZGs3ZDkxYUE",
         "pageTitle": "",
@@ -1250,7 +2078,7 @@
       "sourceType": "media",
       "publishedAt": "2026-12-25T10:37:19+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2027-01-01T23:59:59+09:00",
@@ -1275,7 +2103,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85OWRGcVRBVkZaR1dVWkh1a25tUzdOc0hLbGk3Y0xBXzJWTjFHTmZObjhEY3BXZEpjcDhmWG9iUlRXX1VRbnAwRXEtZUlzWDNLV2pvc0pMOXBJMDF6ZVE?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85OWRGcVRBVkZaR1dVWkh1a25tUzdOc0hLbGk3Y0xBXzJWTjFHTmZObjhEY3BXZEpjcDhmWG9iUlRXX1VRbnAwRXEtZUlzWDNLV2pvc0pMOXBJMDF6ZVE",
         "pageTitle": "",
@@ -1299,7 +2127,7 @@
       "sourceType": "media",
       "publishedAt": "2026-12-25T10:36:28+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2027-01-01T23:59:59+09:00",
@@ -1324,7 +2152,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TVnJ4c2NiNkV1cGRrc1JUdDFvYmlDcVJDc3NIaml3dGhSdUViUGwtd1VWLTFzOGZxU1hVZjRYaDZCYWZMSGhNc3VWd29rcWswS1RFVmJlRnlDOUlEUGc?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TVnJ4c2NiNkV1cGRrc1JUdDFvYmlDcVJDc3NIaml3dGhSdUViUGwtd1VWLTFzOGZxU1hVZjRYaDZCYWZMSGhNc3VWd29rcWswS1RFVmJlRnlDOUlEUGc",
         "pageTitle": "",
@@ -1348,7 +2176,7 @@
       "sourceType": "discovery",
       "publishedAt": "2026-12-25T04:19:16+09:00",
       "discoveredAt": "2026-12-25T10:01:05.177505+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2027-01-01T23:59:59+09:00",
@@ -1377,7 +2205,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ic3JNYzhxbm1jV1dTbkRianMxV2l3RnZtU20wSVhQMUpyUGVjSE1wdkhhUjIxSkptV2xnZk13OVhSZDczRXpUY3VVMExKYWppOWExS0xn?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ic3JNYzhxbm1jV1dTbkRianMxV2l3RnZtU20wSVhQMUpyUGVjSE1wdkhhUjIxSkptV2xnZk13OVhSZDczRXpUY3VVMExKYWppOWExS0xn",
         "pageTitle": "",
@@ -1409,13 +2237,14 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 65,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "171035fac75f090165bc",
       "articleFingerprint": "0017be3e3a2a359657a9",
@@ -1436,7 +2265,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 0
+      "relatedCount": 0,
+      "previousStatus": "review"
     },
     {
       "id": "20261225-region-facility-ishikawa-rakujuen-0e9044f2b2",
@@ -1449,7 +2279,7 @@
       "sourceType": "discovery",
       "publishedAt": "2026-12-25T03:42:20+09:00",
       "discoveredAt": "2026-12-25T10:01:05.177505+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2027-01-01T23:59:59+09:00",
@@ -1470,7 +2300,7 @@
       "duplicateOf": "20261225-region-facility-ishikawa-rakujuen-186510e8c1",
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CRnZpcV9za3hJNVQyejhKUmN2RjRMajBkVGVMM2o1YVQ4dGVqYTNPYjhXS203TVN2aVR4U2ZEcDJGZ01sM0xxbWNXTW1UQWE5Yk5tQ1JvSEpfby1S?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CRnZpcV9za3hJNVQyejhKUmN2RjRMajBkVGVMM2o1YVQ4dGVqYTNPYjhXS203TVN2aVR4U2ZEcDJGZ01sM0xxbWNXTW1UQWE5Yk5tQ1JvSEpfby1S",
         "pageTitle": "",
@@ -1501,13 +2331,14 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 65,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "71f89942b34b9a824971",
       "articleFingerprint": "3d2a2f1fce339ce71d10",
@@ -1528,7 +2359,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 0
+      "relatedCount": 0,
+      "previousStatus": "review"
     },
     {
       "id": "20261224-okinawa-times-c99db71f71",
@@ -1541,7 +2373,7 @@
       "sourceType": "media",
       "publishedAt": "2026-12-24T18:03:34+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-31T23:59:59+09:00",
@@ -1565,7 +2397,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwdUVXb2x5YkhxQ2dhTmhmSHFJekszRHpFN0ZqUllsaUZUZnJxR3hYTjRNM1hMcUUzMEFmalVldkVDY05zd2pUZTBDRXAzazFaYXhzMXhGb0Y4VVRtV3c?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwdUVXb2x5YkhxQ2dhTmhmSHFJekszRHpFN0ZqUllsaUZUZnJxR3hYTjRNM1hMcUUzMEFmalVldkVDY05zd2pUZTBDRXAzazFaYXhzMXhGb0Y4VVRtV3c",
         "pageTitle": "",
@@ -1589,7 +2421,7 @@
       "sourceType": "media",
       "publishedAt": "2026-12-24T16:15:49+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-31T23:59:59+09:00",
@@ -1615,7 +2447,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sSlJKdzNxS0VMNTBlTTZoYlUzX0h2S2IxbVlhblZkODZ2ZkVpdEF5TzRPWDRYXzlTRjFmYlBVb21Rby1Zbm95TG03TkpMY2ktZXZ2a3lsVzJRXy1rRFE?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sSlJKdzNxS0VMNTBlTTZoYlUzX0h2S2IxbVlhblZkODZ2ZkVpdEF5TzRPWDRYXzlTRjFmYlBVb21Rby1Zbm95TG03TkpMY2ktZXZ2a3lsVzJRXy1rRFE",
         "pageTitle": "",
@@ -1639,7 +2471,7 @@
       "sourceType": "discovery",
       "publishedAt": "2026-12-24T14:30:00+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-31T23:59:59+09:00",
@@ -1670,7 +2502,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBPck0xRTlLQUZZbjZQUnNrajhUNWRQN3dITTlXOTIxcXdZZVhiLTR4VzZkTWc5YU03N0dJX2Jod3NiNWM5OWlVeQ?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBPck0xRTlLQUZZbjZQUnNrajhUNWRQN3dITTlXOTIxcXdZZVhiLTR4VzZkTWc5YU03N0dJX2Jod3NiNWM5OWlVeQ",
         "pageTitle": "",
@@ -1694,7 +2526,7 @@
       "sourceType": "discovery",
       "publishedAt": "2026-12-24T14:30:00+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-31T23:59:59+09:00",
@@ -1725,7 +2557,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWkNQekd6UTVqdW5OdW1EYnUwX1oxTnd5RnR2NWxuNzBoVzFGcDJOYlRnVXpvS3JwanJjN2l3ZmFkUGdqdFpRdDNwN09JcVEwUk5qU05XX0lHSlQzbUFIZkxWYVA4NUlqU0w5WTJtZFU2TFM3eVQyUFY2aWFPZWF2TWFJa3B6X3EwMjY3YV81LXZSNW11UnA2S0tEb9IBlwFBVV95cUxOVnVsMVFZUFlEQ0xQN21ZXzdTeVFhNF9BVUZ4R2hzdFhLZTB1TWNMN1ZyaTdlcjgwVWtHTktWVEZPazFfQXdGa3M2SjNVck8wWkZ1VzdMRWJNeGtNdFJRRXFGcENpdTF0YkFDOEZLTEgwTEJDRFBVb0ZzLUFxLUxCc09QOXJvblJNaXpfODVBZE9iVU8xUk1F?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWkNQekd6UTVqdW5OdW1EYnUwX1oxTnd5RnR2NWxuNzBoVzFGcDJOYlRnVXpvS3JwanJjN2l3ZmFkUGdqdFpRdDNwN09JcVEwUk5qU05XX0lHSlQzbUFIZkxWYVA4NUlqU0w5WTJtZFU2TFM3eVQyUFY2aWFPZWF2TWFJa3B6X3EwMjY3YV81LXZSNW11UnA2S0tEb9IBlwFBVV95cUxOVnVsMVFZUFlEQ0xQN21ZXzdTeVFhNF9BVUZ4R2hzdFhLZTB1TWNMN1ZyaTdlcjgwVWtHTktWVEZPazFfQXdGa3M2SjNVck8wWkZ1VzdMRWJNeGtNdFJRRXFGcENpdTF0YkFDOEZLTEgwTEJDRFBVb0ZzLUFxLUxCc09QOXJvblJNaXpfODVBZE9iVU8xUk1F",
         "pageTitle": "",
@@ -1749,7 +2581,7 @@
       "sourceType": "discovery",
       "publishedAt": "2026-12-24T14:30:00+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-31T23:59:59+09:00",
@@ -1773,7 +2605,7 @@
       "duplicateOf": "20261224-region-theme-ishikawa-bullfighting-4c6a91317c",
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBPck0xRTlLQUZZbjZQUnNrajhUNWRQN3dITTlXOTIxcXdZZVhiLTR4VzZkTWc5YU03N0dJX2Jod3NiNWM5OWlVeQ?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBPck0xRTlLQUZZbjZQUnNrajhUNWRQN3dITTlXOTIxcXdZZVhiLTR4VzZkTWc5YU03N0dJX2Jod3NiNWM5OWlVeQ",
         "pageTitle": "",
@@ -1796,7 +2628,7 @@
       "sourceType": "discovery",
       "publishedAt": "2026-12-24T14:30:00+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-31T23:59:59+09:00",
@@ -1820,7 +2652,7 @@
       "duplicateOf": "20261224-region-theme-ishikawa-bullfighting-aa26f141f8",
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWkNQekd6UTVqdW5OdW1EYnUwX1oxTnd5RnR2NWxuNzBoVzFGcDJOYlRnVXpvS3JwanJjN2l3ZmFkUGdqdFpRdDNwN09JcVEwUk5qU05XX0lHSlQzbUFIZkxWYVA4NUlqU0w5WTJtZFU2TFM3eVQyUFY2aWFPZWF2TWFJa3B6X3EwMjY3YV81LXZSNW11UnA2S0tEb9IBlwFBVV95cUxOVnVsMVFZUFlEQ0xQN21ZXzdTeVFhNF9BVUZ4R2hzdFhLZTB1TWNMN1ZyaTdlcjgwVWtHTktWVEZPazFfQXdGa3M2SjNVck8wWkZ1VzdMRWJNeGtNdFJRRXFGcENpdTF0YkFDOEZLTEgwTEJDRFBVb0ZzLUFxLUxCc09QOXJvblJNaXpfODVBZE9iVU8xUk1F?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWkNQekd6UTVqdW5OdW1EYnUwX1oxTnd5RnR2NWxuNzBoVzFGcDJOYlRnVXpvS3JwanJjN2l3ZmFkUGdqdFpRdDNwN09JcVEwUk5qU05XX0lHSlQzbUFIZkxWYVA4NUlqU0w5WTJtZFU2TFM3eVQyUFY2aWFPZWF2TWFJa3B6X3EwMjY3YV81LXZSNW11UnA2S0tEb9IBlwFBVV95cUxOVnVsMVFZUFlEQ0xQN21ZXzdTeVFhNF9BVUZ4R2hzdFhLZTB1TWNMN1ZyaTdlcjgwVWtHTktWVEZPazFfQXdGa3M2SjNVck8wWkZ1VzdMRWJNeGtNdFJRRXFGcENpdTF0YkFDOEZLTEgwTEJDRFBVb0ZzLUFxLUxCc09QOXJvblJNaXpfODVBZE9iVU8xUk1F",
         "pageTitle": "",
@@ -1843,7 +2675,7 @@
       "sourceType": "media",
       "publishedAt": "2026-12-24T09:28:52+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-31T23:59:59+09:00",
@@ -1867,7 +2699,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UM3FMMUN1dVQwWUEyb3RmeVBnNzI4d0JXdjdGeUlpellWRGU3Z1doNHhHRlExb1pITGdjSzlDWkN2UmhLYTVSVDY4Nzh1ODNDeHVRTDdTaTByTl9CX0E?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UM3FMMUN1dVQwWUEyb3RmeVBnNzI4d0JXdjdGeUlpellWRGU3Z1doNHhHRlExb1pITGdjSzlDWkN2UmhLYTVSVDY4Nzh1ODNDeHVRTDdTaTByTl9CX0E",
         "pageTitle": "",
@@ -1891,7 +2723,7 @@
       "sourceType": "media",
       "publishedAt": "2026-12-24T08:20:00+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-31T23:59:59+09:00",
@@ -1916,7 +2748,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VXzU2Vl9kN0hXbFJpcG9GNm9sVFd6RThsLV9YLUIxUjg3bU1ULTV3UVdJdkxHaVJDNnR4MmZNc2FnV3QwUlFRa2FZT2tFWTZtZjdWbUNuSklyUmwxSGc?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VXzU2Vl9kN0hXbFJpcG9GNm9sVFd6RThsLV9YLUIxUjg3bU1ULTV3UVdJdkxHaVJDNnR4MmZNc2FnV3QwUlFRa2FZT2tFWTZtZjdWbUNuSklyUmwxSGc",
         "pageTitle": "",
@@ -1940,7 +2772,7 @@
       "sourceType": "discovery",
       "publishedAt": "2026-12-24T06:16:37+09:00",
       "discoveredAt": "2026-12-25T10:01:05.177505+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-31T23:59:59+09:00",
@@ -1969,7 +2801,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JbktQSGxneDY5VGdmRXRWZVR3eldqWTZaaTYwVjBTSm03MUFQZUphOFcyVmxRTXZwTGNRVWpVWFFKaFZja1Z1dzg3T25weGF4MWFJRWs5eUpCZw?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JbktQSGxneDY5VGdmRXRWZVR3eldqWTZaaTYwVjBTSm03MUFQZUphOFcyVmxRTXZwTGNRVWpVWFFKaFZja1Z1dzg3T25weGF4MWFJRWs5eUpCZw",
         "pageTitle": "",
@@ -1993,7 +2825,7 @@
       "sourceType": "discovery",
       "publishedAt": "2026-12-24T05:21:00+09:00",
       "discoveredAt": "2026-12-24T10:04:58.618714+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-31T23:59:59+09:00",
@@ -2019,7 +2851,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CTXZ1dnJSRkRzenlDRUlQRGZRbVloRHlqWTNiQkpZdXg2aDJzR3dXXzlpSTJlM1dRNXZDVWlDZGozRGhxb3dURHRaNHJWclU?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CTXZ1dnJSRkRzenlDRUlQRGZRbVloRHlqWTNiQkpZdXg2aDJzR3dXXzlpSTJlM1dRNXZDVWlDZGozRGhxb3dURHRaNHJWclU",
         "pageTitle": "",
@@ -2043,7 +2875,7 @@
       "sourceType": "discovery",
       "publishedAt": "2026-12-24T05:21:00+09:00",
       "discoveredAt": "2026-12-24T10:04:58.618714+09:00",
-      "checkedAt": "2026-12-24T10:04:58.618714+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-31T23:59:59+09:00",
@@ -2053,14 +2885,13 @@
         "石川署"
       ],
       "confidence": 45,
-      "status": "expired",
-      "requiresReview": false,
+      "status": "review",
+      "requiresReview": true,
       "reviewReasons": [
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区・日時・情報源の自動掲載条件を満たした",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "掲載・判断期間を過ぎたため監査記録へ移動"
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
       ],
       "fingerprint": "fd7e044aae1946a724a6",
       "articleFingerprint": "3a9972b65ceb657b7e61",
@@ -2070,7 +2901,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-24T10:04:58.618714+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EWjB6eHJyS0RJS0tWZkV1a2k2aDhPTF9rS25VOGRYTUhuR0oxUlV3ZHh1V3lyNUU1ZzdFRFBGOFo5dGlLTXBuNmN3SQ?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EWjB6eHJyS0RJS0tWZkV1a2k2aDhPTF9rS25VOGRYTUhuR0oxUlV3ZHh1V3lyNUU1ZzdFRFBGOFo5dGlLTXBuNmN3SQ",
         "pageTitle": "",
@@ -2081,8 +2912,7 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 0,
-      "previousStatus": "review"
+      "relatedCount": 0
     },
     {
       "id": "20261224-region-facility-ishikawa-rakujuen-b55101b747",
@@ -2095,7 +2925,7 @@
       "sourceType": "discovery",
       "publishedAt": "2026-12-24T04:11:30+09:00",
       "discoveredAt": "2026-12-24T10:04:58.618714+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-31T23:59:59+09:00",
@@ -2116,7 +2946,7 @@
       "duplicateOf": "20261224-region-facility-ishikawa-rakujuen-16d4951105",
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xZC1FeTcwUkNlcVBvYTRkSDVJODU4bGxuLVJhdDJ2RUNYUkdkd2JTWDJwcUdFUTE2czRDd3RJSTU2b0VOb2xRTXQxWjZhOFhEcVNZM203Nld1NXla?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xZC1FeTcwUkNlcVBvYTRkSDVJODU4bGxuLVJhdDJ2RUNYUkdkd2JTWDJwcUdFUTE2czRDd3RJSTU2b0VOb2xRTXQxWjZhOFhEcVNZM203Nld1NXla",
         "pageTitle": "",
@@ -2139,7 +2969,7 @@
       "sourceType": "media",
       "publishedAt": "2026-12-24T04:00:00+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-31T23:59:59+09:00",
@@ -2166,7 +2996,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90SUxXTng3QkowdHJaOG9yRENlUFdiX1pnWGVSS3RwMFFBMGpGS1VNMnRBQW9EQ2x1YVNQZ0JpT3A4b1RqOXdiNjZNU1hzTWhEaDB3cVU1QmRSNEdTY2c?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90SUxXTng3QkowdHJaOG9yRENlUFdiX1pnWGVSS3RwMFFBMGpGS1VNMnRBQW9EQ2x1YVNQZ0JpT3A4b1RqOXdiNjZNU1hzTWhEaDB3cVU1QmRSNEdTY2c",
         "pageTitle": "",
@@ -2190,7 +3020,7 @@
       "sourceType": "discovery",
       "publishedAt": "2026-12-24T04:00:00+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-31T23:59:59+09:00",
@@ -2213,7 +3043,7 @@
       "duplicateOf": "20261224-okinawa-times-76516239bf",
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90SUxXTng3QkowdHJaOG9yRENlUFdiX1pnWGVSS3RwMFFBMGpGS1VNMnRBQW9EQ2x1YVNQZ0JpT3A4b1RqOXdiNjZNU1hzTWhEaDB3cVU1QmRSNEdTY2c?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90SUxXTng3QkowdHJaOG9yRENlUFdiX1pnWGVSS3RwMFFBMGpGS1VNMnRBQW9EQ2x1YVNQZ0JpT3A4b1RqOXdiNjZNU1hzTWhEaDB3cVU1QmRSNEdTY2c",
         "pageTitle": "",
@@ -2318,7 +3148,7 @@
         "venue": ""
       },
       "relatedCount": 1,
-      "previousStatus": "review"
+      "previousStatus": "duplicate"
     },
     {
       "id": "20261224-okinawa-times-81e87c9d23",
@@ -2364,7 +3194,7 @@
         "venue": ""
       },
       "relatedCount": 0,
-      "previousStatus": "review"
+      "previousStatus": "duplicate"
     },
     {
       "id": "20261223-okinawa-times-d9d00db676",
@@ -2377,7 +3207,7 @@
       "sourceType": "media",
       "publishedAt": "2026-12-23T18:13:00+09:00",
       "discoveredAt": "2026-12-24T10:04:58.618714+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-30T23:59:59+09:00",
@@ -2401,7 +3231,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JWlJEQ2h4MHFncXU5dV9zd2g5MlA4MGZrajNJd1RQY2RJYldFTjFJc3hqbVQyekpULTFCMXR5bWRzT0daTHREVDhGZUlSeUVDTlB2MTB0X29aOTFOOFE?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JWlJEQ2h4MHFncXU5dV9zd2g5MlA4MGZrajNJd1RQY2RJYldFTjFJc3hqbVQyekpULTFCMXR5bWRzT0daTHREVDhGZUlSeUVDTlB2MTB0X29aOTFOOFE",
         "pageTitle": "",
@@ -2425,7 +3255,7 @@
       "sourceType": "media",
       "publishedAt": "2026-12-23T12:27:12+09:00",
       "discoveredAt": "2026-12-24T10:04:58.618714+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-30T23:59:59+09:00",
@@ -2451,9 +3281,57 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WZHhPZjFUd3loU2Eza09lR3ZidWhIa3FldFl6U2hVSW4yQy11dTJ2eF9DYnB6QUJTdHRLUDBoZmRzVm5aTTh4YTVCbEJPdlBaVGRtbFRWQ2ZzMWF1ZXc?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WZHhPZjFUd3loU2Eza09lR3ZidWhIa3FldFl6U2hVSW4yQy11dTJ2eF9DYnB6QUJTdHRLUDBoZmRzVm5aTTh4YTVCbEJPdlBaVGRtbFRWQ2ZzMWF1ZXc",
+        "pageTitle": "",
+        "matchedFacilities": [],
+        "organizer": "",
+        "error": "記事本文の主要部分を抽出できない",
+        "eventStartsAt": null,
+        "eventEndsAt": null,
+        "venue": ""
+      },
+      "relatedCount": 0
+    },
+    {
+      "id": "20261223-okinawa-times-d5a14a3d82",
+      "title": "好きな選手、１位は大谷 笹川スポーツ財団調査 - 沖縄タイムス社",
+      "displayTitle": "好きな選手、1位は大谷 笹川スポーツ財団調査",
+      "summary": "好きな選手、１位は大谷 笹川スポーツ財団調査 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HUXNxS1ExOUZldHZjYjRkbnc1LVdSejNOZW9zZWNpdm1DamhzWHNQY2tCcm1QclJ4MjhKT1ZMakFVTUxrcDZib080TF9UNnVNbHFTTWZRTDBKbUg3ZkE?oc=5",
+      "sourceId": "okinawa-times",
+      "sourceName": "沖縄タイムス",
+      "sourceType": "media",
+      "publishedAt": "2026-12-23T12:19:35+09:00",
+      "discoveredAt": "2026-12-27T09:18:28.545744+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "expiresAt": "2026-12-30T23:59:59+09:00",
+      "category": "news",
+      "localScore": 0,
+      "localEvidence": [],
+      "confidence": 65,
+      "status": "review",
+      "requiresReview": true,
+      "reviewReasons": [
+        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
+        "石川地区との関連根拠が不足",
+        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+      ],
+      "fingerprint": "4ea796e0d4c44b81a4b3",
+      "articleFingerprint": "d5a14a3d82b6bfa0bd44",
+      "facilityId": null,
+      "eventMarkers": [],
+      "relatedUrls": [],
+      "duplicateOf": null,
+      "contentCheck": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HUXNxS1ExOUZldHZjYjRkbnc1LVdSejNOZW9zZWNpdm1DamhzWHNQY2tCcm1QclJ4MjhKT1ZMakFVTUxrcDZib080TF9UNnVNbHFTTWZRTDBKbUg3ZkE?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HUXNxS1ExOUZldHZjYjRkbnc1LVdSejNOZW9zZWNpdm1DamhzWHNQY2tCcm1QclJ4MjhKT1ZMakFVTUxrcDZib080TF9UNnVNbHFTTWZRTDBKbUg3ZkE",
         "pageTitle": "",
         "matchedFacilities": [],
         "organizer": "",
@@ -2526,7 +3404,7 @@
       "sourceType": "media",
       "publishedAt": "2026-12-23T11:00:00+09:00",
       "discoveredAt": "2026-12-24T10:04:58.618714+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-30T23:59:59+09:00",
@@ -2550,7 +3428,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aZlJMMnViUkx4UEs3dW1mSjZ3VW5IcWZ0bzdCVmZqN3hJSnkyYmtlZmpyUy1BT3NmSHQ0dzY2WDJTZjdGVEMzWTk2S1ZuY0JsWnhlQWNnVXd3UTQ1RHc?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aZlJMMnViUkx4UEs3dW1mSjZ3VW5IcWZ0bzdCVmZqN3hJSnkyYmtlZmpyUy1BT3NmSHQ0dzY2WDJTZjdGVEMzWTk2S1ZuY0JsWnhlQWNnVXd3UTQ1RHc",
         "pageTitle": "",
@@ -2674,7 +3552,7 @@
       "sourceType": "media",
       "publishedAt": "2026-12-23T04:00:00+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-30T23:59:59+09:00",
@@ -2698,7 +3576,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aUDhBTmxxU2Yta2VCbkpfRGF2Wm5kekdEMVdtY01xSzVXZG1BUlRNcDRUOFZ2ZUxmNkpyLS1DRjlsXzBCQ3p0a1BOTmJTT21WQmhLNTJERkZJVEJiV2c?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aUDhBTmxxU2Yta2VCbkpfRGF2Wm5kekdEMVdtY01xSzVXZG1BUlRNcDRUOFZ2ZUxmNkpyLS1DRjlsXzBCQ3p0a1BOTmJTT21WQmhLNTJERkZJVEJiV2c",
         "pageTitle": "",
@@ -2722,7 +3600,7 @@
       "sourceType": "media",
       "publishedAt": "2026-12-23T03:57:00+09:00",
       "discoveredAt": "2026-12-26T09:49:34.042757+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-30T23:59:59+09:00",
@@ -2746,7 +3624,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aVUw0OXFLcnFxN2NVaVdnWWFUUV9GaVliRTdFSnVLWHZPUWFVRHRNRG82VkFacGJ2UFNtOE1TTDE0X3RPU1RqSnJmM3hSc3dDbFZwMUZRVGZSUTNheGc?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aVUw0OXFLcnFxN2NVaVdnWWFUUV9GaVliRTdFSnVLWHZPUWFVRHRNRG82VkFacGJ2UFNtOE1TTDE0X3RPU1RqSnJmM3hSc3dDbFZwMUZRVGZSUTNheGc",
         "pageTitle": "",
@@ -2817,7 +3695,7 @@
       "sourceType": "discovery",
       "publishedAt": "2026-12-22T15:24:31+09:00",
       "discoveredAt": "2026-12-23T09:57:54.675859+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-29T23:59:59+09:00",
@@ -2844,7 +3722,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91OXc2d0dpc0V5aDhFLTY3aDRGbXNhZDlVMUhOSTQ5OG5wbW9LMFYzRFdJMmRFUnU2SC1nc0hWZEE0WnM5ZS1sTFJ6emdWWDNEOUtWU3FfR1lnaXRyVk03Q2Vpc1U2dDViMFE?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91OXc2d0dpc0V5aDhFLTY3aDRGbXNhZDlVMUhOSTQ5OG5wbW9LMFYzRFdJMmRFUnU2SC1nc0hWZEE0WnM5ZS1sTFJ6emdWWDNEOUtWU3FfR1lnaXRyVk03Q2Vpc1U2dDViMFE",
         "pageTitle": "",
@@ -2876,13 +3754,14 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 65,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "6ebe03396ab6f1a61283",
       "articleFingerprint": "b7b75df0013880d32aa5",
@@ -2903,7 +3782,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 0
+      "relatedCount": 0,
+      "previousStatus": "review"
     },
     {
       "id": "20261221-okinawa-times-9eb5dec740",
@@ -2974,13 +3854,14 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 65,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "c587c5eac8b7b348fbde",
       "articleFingerprint": "8cd28082b684c6fee436",
@@ -3001,7 +3882,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 0
+      "relatedCount": 0,
+      "previousStatus": "review"
     },
     {
       "id": "20261221-google-news-ishikawa-a3ff622ecf",
@@ -3014,7 +3896,7 @@
       "sourceType": "discovery",
       "publishedAt": "2026-12-21T16:34:00+09:00",
       "discoveredAt": "2026-12-22T11:31:24.675518+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-28T23:59:59+09:00",
@@ -3043,7 +3925,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03aHM5T29idmNvRDZhbDhrbktIN0FNRFBITVpOc0x5SGJYYVBaakR3bmtzOTdNTFZDUmwxM3hjNFVOVDVxUWFYZkt2b3FKenNva2VhRldWUjYxekVVMXpZ?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03aHM5T29idmNvRDZhbDhrbktIN0FNRFBITVpOc0x5SGJYYVBaakR3bmtzOTdNTFZDUmwxM3hjNFVOVDVxUWFYZkt2b3FKenNva2VhRldWUjYxekVVMXpZ",
         "pageTitle": "",
@@ -3067,7 +3949,7 @@
       "sourceType": "discovery",
       "publishedAt": "2026-12-21T16:34:00+09:00",
       "discoveredAt": "2026-12-22T11:31:24.675518+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-28T23:59:59+09:00",
@@ -3092,7 +3974,7 @@
       "duplicateOf": "20261221-google-news-ishikawa-a3ff622ecf",
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03aHM5T29idmNvRDZhbDhrbktIN0FNRFBITVpOc0x5SGJYYVBaakR3bmtzOTdNTFZDUmwxM3hjNFVOVDVxUWFYZkt2b3FKenNva2VhRldWUjYxekVVMXpZ?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03aHM5T29idmNvRDZhbDhrbktIN0FNRFBITVpOc0x5SGJYYVBaakR3bmtzOTdNTFZDUmwxM3hjNFVOVDVxUWFYZkt2b3FKenNva2VhRldWUjYxekVVMXpZ",
         "pageTitle": "",
@@ -3216,7 +4098,7 @@
       "sourceType": "media",
       "publishedAt": "2026-12-21T12:34:00+09:00",
       "discoveredAt": "2026-12-22T11:31:24.675518+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-28T23:59:59+09:00",
@@ -3240,7 +4122,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsdkMwOHh2NjJXNlpBc1BLdzV4U0JLaGtEMlp2WlJRVFczcW1uMFM3cllyUmhkemc0Qms5UVRnMkxVUHdvUWlELW5VNHB4R1ZDMnhmYzZZV2dRY1JIeWc?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsdkMwOHh2NjJXNlpBc1BLdzV4U0JLaGtEMlp2WlJRVFczcW1uMFM3cllyUmhkemc0Qms5UVRnMkxVUHdvUWlELW5VNHB4R1ZDMnhmYzZZV2dRY1JIeWc",
         "pageTitle": "",
@@ -3264,7 +4146,7 @@
       "sourceType": "discovery",
       "publishedAt": "2026-12-21T12:18:46+09:00",
       "discoveredAt": "2026-12-23T09:57:54.675859+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-28T23:59:59+09:00",
@@ -3290,7 +4172,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uejktdDA4NUx0VTdndlRPWXFUVU85Wl9sWWNxcHlYUXFxSzlqanpHRERvaUVCd09CZlFqSTNBNTM5SnQtcFBfbGtxeVhmVERXXzMwTA?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uejktdDA4NUx0VTdndlRPWXFUVU85Wl9sWWNxcHlYUXFxSzlqanpHRERvaUVCd09CZlFqSTNBNTM5SnQtcFBfbGtxeVhmVERXXzMwTA",
         "pageTitle": "",
@@ -3373,13 +4255,14 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 65,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "f8d39bf5eb7c3dfef42b",
       "articleFingerprint": "3591505cb316041a10d2",
@@ -3400,7 +4283,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 0
+      "relatedCount": 0,
+      "previousStatus": "review"
     },
     {
       "id": "20261221-ryukyu-shimpo-be53172265",
@@ -3595,7 +4479,7 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 1,
+      "relatedCount": 0,
       "previousStatus": "review"
     },
     {
@@ -3659,7 +4543,7 @@
       "sourceType": "media",
       "publishedAt": "2026-12-20T11:47:02+09:00",
       "discoveredAt": "2026-12-23T09:57:54.675859+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
       "eventStartsAt": null,
       "eventEndsAt": null,
       "expiresAt": "2026-12-27T23:59:59+09:00",
@@ -3684,7 +4568,7 @@
       "duplicateOf": null,
       "contentCheck": {
         "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
         "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zQlozcDc5VEhMVEtNN1NYc3dseGk5U2RrV3JVeWhsZEZ2WFgzTUhBdFNEc2ZBLUx1aXlmdVBXOTVsZFBlS3NpY21EUXV1UkV1WHdycUNraHFRNzhmWVE?oc=5",
         "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zQlozcDc5VEhMVEtNN1NYc3dseGk5U2RrV3JVeWhsZEZ2WFgzTUhBdFNEc2ZBLUx1aXlmdVBXOTVsZFBlS3NpY21EUXV1UkV1WHdycUNraHFRNzhmWVE",
         "pageTitle": "",
@@ -3741,7 +4625,60 @@
         "eventStartsAt": null,
         "eventEndsAt": null,
         "venue": ""
-      }
+      },
+      "previousStatus": "duplicate"
+    },
+    {
+      "id": "20261220-region-theme-ishikawa-bullfighting-70573c32d5",
+      "title": "美ノ海「引かない相撲を」 故郷で勝利、冷静さ変わらず 大相撲うるま場所 - 琉球新報デジタル",
+      "displayTitle": "美ノ海「引かない相撲を」 故郷で勝利、冷静さ変わらず 大相撲うるま場所",
+      "summary": "美ノ海「引かない相撲を」 故郷で勝利、冷静さ変わらず 大相撲うるま場所 琉球新報デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9neERwN1hoZVViUFQ2OXhPMVQ4eWNkeWZHUnN5UzFqVy0yU2IwQlVUcThUY3d3UXlIdE5MS0pwLVJQSUdScHRmN0h3OFJtb3JPLUJXWVFWOFJzbEFzU3c?oc=5",
+      "sourceId": "region-theme-ishikawa-bullfighting",
+      "sourceName": "石川固有テーマ：闘牛",
+      "sourceType": "discovery",
+      "publishedAt": "2026-12-20T11:39:18+09:00",
+      "discoveredAt": "2026-12-21T09:06:26.521093+09:00",
+      "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+      "eventStartsAt": null,
+      "eventEndsAt": null,
+      "expiresAt": "2026-12-27T23:59:59+09:00",
+      "category": "news",
+      "localScore": 35,
+      "localEvidence": [
+        "取得元候補：石川固有テーマ：闘牛"
+      ],
+      "confidence": 45,
+      "status": "review",
+      "requiresReview": true,
+      "reviewReasons": [
+        "地域固有テーマ専用検索で発見したが、記事内の地域文脈確認が必要",
+        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
+        "石川地区との関係を確認できないため記録",
+        "石川地区との関係を確定できないため判断保留",
+        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
+        "同じ内容の記事1件を代表記事へ統合"
+      ],
+      "fingerprint": "7719159e9204ef626755",
+      "articleFingerprint": "70573c32d5283da19717",
+      "facilityId": null,
+      "eventMarkers": [],
+      "relatedUrls": [],
+      "duplicateOf": null,
+      "contentCheck": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T09:18:28.545744+09:00",
+        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9neERwN1hoZVViUFQ2OXhPMVQ4eWNkeWZHUnN5UzFqVy0yU2IwQlVUcThUY3d3UXlIdE5MS0pwLVJQSUdScHRmN0h3OFJtb3JPLUJXWVFWOFJzbEFzU3c?oc=5",
+        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9neERwN1hoZVViUFQ2OXhPMVQ4eWNkeWZHUnN5UzFqVy0yU2IwQlVUcThUY3d3UXlIdE5MS0pwLVJQSUdScHRmN0h3OFJtb3JPLUJXWVFWOFJzbEFzU3c",
+        "pageTitle": "",
+        "matchedFacilities": [],
+        "organizer": "",
+        "error": "記事本文の主要部分を抽出できない",
+        "eventStartsAt": null,
+        "eventEndsAt": null,
+        "venue": ""
+      },
+      "relatedCount": 1
     },
     {
       "id": "20261220-ryukyu-shimpo-70573c32d5",
@@ -3762,21 +4699,17 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 65,
-      "status": "review",
-      "requiresReview": true,
+      "status": "duplicate",
+      "requiresReview": false,
       "reviewReasons": [
-        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
-        "石川地区との関連根拠が不足",
-        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "同じ内容の記事1件を代表記事へ統合"
+        "同じ内容として代表記事「美ノ海「引かない相撲を」 故郷で勝利、冷静さ変わらず 大相撲うるま場所」へ統合"
       ],
       "fingerprint": "7719159e9204ef626755",
       "articleFingerprint": "70573c32d5283da19717",
       "facilityId": null,
       "eventMarkers": [],
       "relatedUrls": [],
-      "duplicateOf": null,
+      "duplicateOf": "20261220-region-theme-ishikawa-bullfighting-70573c32d5",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-26T09:49:34.042757+09:00",
@@ -3790,53 +4723,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 1
-    },
-    {
-      "id": "20261220-region-theme-ishikawa-bullfighting-70573c32d5",
-      "title": "美ノ海「引かない相撲を」 故郷で勝利、冷静さ変わらず 大相撲うるま場所 - 琉球新報デジタル",
-      "displayTitle": "美ノ海「引かない相撲を」 故郷で勝利、冷静さ変わらず 大相撲うるま場所",
-      "summary": "美ノ海「引かない相撲を」 故郷で勝利、冷静さ変わらず 大相撲うるま場所 琉球新報デジタル",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9neERwN1hoZVViUFQ2OXhPMVQ4eWNkeWZHUnN5UzFqVy0yU2IwQlVUcThUY3d3UXlIdE5MS0pwLVJQSUdScHRmN0h3OFJtb3JPLUJXWVFWOFJzbEFzU3c?oc=5",
-      "sourceId": "region-theme-ishikawa-bullfighting",
-      "sourceName": "石川固有テーマ：闘牛",
-      "sourceType": "discovery",
-      "publishedAt": "2026-12-20T11:39:18+09:00",
-      "discoveredAt": "2026-12-21T09:06:26.521093+09:00",
-      "checkedAt": "2026-12-26T09:49:34.042757+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-27T23:59:59+09:00",
-      "category": "news",
-      "localScore": 35,
-      "localEvidence": [
-        "取得元候補：石川固有テーマ：闘牛"
-      ],
-      "confidence": 45,
-      "status": "duplicate",
-      "requiresReview": false,
-      "reviewReasons": [
-        "同じ内容として代表記事「美ノ海「引かない相撲を」 故郷で勝利、冷静さ変わらず 大相撲うるま場所」へ統合"
-      ],
-      "fingerprint": "7719159e9204ef626755",
-      "articleFingerprint": "70573c32d5283da19717",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [],
-      "duplicateOf": "20261220-ryukyu-shimpo-70573c32d5",
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-12-26T09:49:34.042757+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9neERwN1hoZVViUFQ2OXhPMVQ4eWNkeWZHUnN5UzFqVy0yU2IwQlVUcThUY3d3UXlIdE5MS0pwLVJQSUdScHRmN0h3OFJtb3JPLUJXWVFWOFJzbEFzU3c?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9neERwN1hoZVViUFQ2OXhPMVQ4eWNkeWZHUnN5UzFqVy0yU2IwQlVUcThUY3d3UXlIdE5MS0pwLVJQSUdScHRmN0h3OFJtb3JPLUJXWVFWOFJzbEFzU3c",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      }
+      "relatedCount": 1,
+      "previousStatus": "review"
     },
     {
       "id": "20261220-region-discovery-ishikawa-events-culture-39358954a6",
@@ -3857,13 +4745,14 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 45,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "11980bc4f30c1691df26",
       "articleFingerprint": "39358954a6a69204394d",
@@ -3884,7 +4773,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 0
+      "relatedCount": 0,
+      "previousStatus": "review"
     },
     {
       "id": "20261220-okinawa-times-bc0b307943",
@@ -3905,14 +4795,15 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 65,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
         "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "同じ内容の記事4件を代表記事へ統合"
+        "同じ内容の記事4件を代表記事へ統合",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "89786cec07f4889cd76a",
       "articleFingerprint": "bc0b3079432ec05018f9",
@@ -3935,7 +4826,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 4
+      "relatedCount": 4,
+      "previousStatus": "review"
     },
     {
       "id": "20261220-okinawa-times-97a9f7ad25",
@@ -3979,7 +4871,8 @@
         "eventStartsAt": null,
         "eventEndsAt": null,
         "venue": ""
-      }
+      },
+      "previousStatus": "duplicate"
     },
     {
       "id": "20261220-region-theme-ishikawa-bullfighting-bc0b307943",
@@ -4115,7 +5008,8 @@
         "eventStartsAt": null,
         "eventEndsAt": null,
         "venue": ""
-      }
+      },
+      "previousStatus": "duplicate"
     },
     {
       "id": "20261220-ryukyu-shimpo-b3906de0a4",
@@ -4136,14 +5030,15 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 65,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
         "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "同じ内容の記事2件を代表記事へ統合"
+        "同じ内容の記事2件を代表記事へ統合",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "17ac81e1f201d439c6a1",
       "articleFingerprint": "b3906de0a4e6276d262f",
@@ -4164,7 +5059,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 2
+      "relatedCount": 2,
+      "previousStatus": "review"
     },
     {
       "id": "20261220-ryukyu-shimpo-0b79add0ea",
@@ -4185,13 +5081,14 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 65,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "b89a623d7e1d55f34a59",
       "articleFingerprint": "0b79add0eaacad36ba84",
@@ -4212,7 +5109,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 0
+      "relatedCount": 0,
+      "previousStatus": "review"
     },
     {
       "id": "20261220-ryukyu-shimpo-197bce91a5",
@@ -4476,14 +5374,15 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 65,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
         "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "同じ内容の記事2件を代表記事へ統合"
+        "同じ内容の記事2件を代表記事へ統合",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "774e20f3122d0b6a03be",
       "articleFingerprint": "856ff262f182d61ec91d",
@@ -4506,7 +5405,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 2
+      "relatedCount": 2,
+      "previousStatus": "review"
     },
     {
       "id": "20261220-okinawa-times-59f783c54d",
@@ -4550,7 +5450,8 @@
         "eventStartsAt": null,
         "eventEndsAt": null,
         "venue": ""
-      }
+      },
+      "previousStatus": "duplicate"
     },
     {
       "id": "20261220-google-news-ishikawa-334f48bf95",
@@ -4599,7 +5500,7 @@
         "venue": ""
       },
       "relatedCount": 0,
-      "previousStatus": "review"
+      "previousStatus": "duplicate"
     },
     {
       "id": "20261220-okinawa-times-7b20f6e8a7",
@@ -4666,14 +5567,15 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 65,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
         "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "同じ内容の記事1件を代表記事へ統合"
+        "同じ内容の記事1件を代表記事へ統合",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "ea3db61b2e7f74b8717a",
       "articleFingerprint": "98439b974d109466bbc9",
@@ -4699,7 +5601,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 1
+      "relatedCount": 1,
+      "previousStatus": "review"
     },
     {
       "id": "20261220-okinawa-times-f1481afb90",
@@ -4746,7 +5649,8 @@
         "eventStartsAt": null,
         "eventEndsAt": null,
         "venue": ""
-      }
+      },
+      "previousStatus": "duplicate"
     },
     {
       "id": "20261220-okinawa-times-891636834d",
@@ -5022,13 +5926,14 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 65,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "d08203a80d352434e55a",
       "articleFingerprint": "ca2ea112833ef38af859",
@@ -5049,7 +5954,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 0
+      "relatedCount": 0,
+      "previousStatus": "review"
     },
     {
       "id": "20261219-region-facility-ishikawa-rakujuen-ce61962456",
@@ -5070,15 +5976,16 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 45,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "同名施設の誤一致を防ぐため地域文脈の確認が必要",
         "施設専用検索で発見したが、記事内に施設名を確認できない",
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "8f53626ff2dd8ca1e9f7",
       "articleFingerprint": "ce61962456948e60d2bc",
@@ -5099,7 +6006,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 0
+      "relatedCount": 0,
+      "previousStatus": "review"
     },
     {
       "id": "20261219-region-facility-ishikawa-rakujuen-2ae23bfea4",
@@ -5276,13 +6184,14 @@
         "石川"
       ],
       "confidence": 65,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "52f87508f9abd89f6f95",
       "articleFingerprint": "f5b89b0fc610c2bd215f",
@@ -5303,7 +6212,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 0
+      "relatedCount": 0,
+      "previousStatus": "review"
     },
     {
       "id": "20261219-okinawa-times-530f144f31",
@@ -5398,7 +6308,8 @@
         "eventStartsAt": null,
         "eventEndsAt": null,
         "venue": ""
-      }
+      },
+      "previousStatus": "duplicate"
     },
     {
       "id": "20261219-google-news-ishikawa-2eff2aa82c",
@@ -5419,13 +6330,14 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 45,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "94deeb3c931a50d3229c",
       "articleFingerprint": "2eff2aa82c73f0fe6e0c",
@@ -5446,7 +6358,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 0
+      "relatedCount": 0,
+      "previousStatus": "review"
     },
     {
       "id": "20261219-ryukyu-shimpo-f995613ec9",
@@ -5467,14 +6380,15 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 65,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
         "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "同じ内容の記事2件を代表記事へ統合"
+        "同じ内容の記事2件を代表記事へ統合",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "bb02b8ced4de33f52ccb",
       "articleFingerprint": "f995613ec9094a6402cb",
@@ -5495,7 +6409,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 2
+      "relatedCount": 2,
+      "previousStatus": "review"
     },
     {
       "id": "20261219-region-theme-ishikawa-bullfighting-f995613ec9",
@@ -5541,7 +6456,8 @@
         "eventStartsAt": null,
         "eventEndsAt": null,
         "venue": ""
-      }
+      },
+      "previousStatus": "duplicate"
     },
     {
       "id": "20261219-ryukyu-shimpo-b41623fbfb",
@@ -5562,14 +6478,15 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 65,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "うるま市内だが石川地区の根拠が不足",
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "eae6e010acb512644ad7",
       "articleFingerprint": "b41623fbfb3fc6b38e92",
@@ -5590,7 +6507,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 0
+      "relatedCount": 0,
+      "previousStatus": "review"
     },
     {
       "id": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
@@ -5611,16 +6529,10 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 45,
-      "status": "review",
-      "requiresReview": true,
+      "status": "duplicate",
+      "requiresReview": false,
       "reviewReasons": [
-        "施設専用検索で発見したが、記事内に施設名を確認できない",
-        "うるま市内だが石川地区の根拠が不足",
-        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
-        "石川地区との関連根拠が不足",
-        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "同じ内容の記事46件を代表記事へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "fd656cd91840a1aea738",
@@ -5639,7 +6551,7 @@
         "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IUlF4bkpYb1I5VzBWb1NwdnVEaWpVeUZ1VXItTzc2cHotT2lOTHJQSEthbmk3cHpHb1dpUWZJZmh3SEFUbzVWaDkwcw?oc=5",
         "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84dXJTSTdxNUFxaWxPNDRxdTNJUHRYcEFDQ2ZxcXFob0JPMFhPdXhxcTZabTJXT0ZLcFNDbm9DN0ZKTzNOZnk3Y08wZy1MdE1rT1VvQTBkNVdwekJQeUE?oc=5"
       ],
-      "duplicateOf": null,
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-26T09:49:34.042757+09:00",
@@ -5653,7 +6565,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 46
+      "relatedCount": 46,
+      "previousStatus": "review"
     },
     {
       "id": "20261219-region-discovery-ishikawa-public-facilities-fd656cd918",
@@ -5677,7 +6590,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "fd656cd91840a1aea738",
@@ -5687,7 +6600,7 @@
         "うるま市具志川の獅子舞第38回全島獅子舞フェスティバルhowllink"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-26T09:49:34.042757+09:00",
@@ -5700,7 +6613,8 @@
         "eventStartsAt": null,
         "eventEndsAt": null,
         "venue": ""
-      }
+      },
+      "previousStatus": "duplicate"
     },
     {
       "id": "20261219-okinawa-times-e734d8d1b8",
@@ -5774,14 +6688,15 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 45,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "施設専用検索で発見したが、記事内に施設名を確認できない",
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "f78dac0a47adda5d94d2",
       "articleFingerprint": "af45b675c58a4cec96f4",
@@ -5802,7 +6717,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 0
+      "relatedCount": 0,
+      "previousStatus": "review"
     },
     {
       "id": "20261219-okinawa-times-57445b5c5f",
@@ -5875,13 +6791,14 @@
       "localScore": 0,
       "localEvidence": [],
       "confidence": 65,
-      "status": "review",
-      "requiresReview": true,
+      "status": "expired",
+      "requiresReview": false,
       "reviewReasons": [
         "Googleニュース経由のため配信元記事を確認できるリンクを使用",
         "石川地区との関連根拠が不足",
         "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留"
+        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
+        "掲載・判断期間を過ぎたため監査記録へ移動"
       ],
       "fingerprint": "56b37260412803139163",
       "articleFingerprint": "fed92c9dcaa137d886d8",
@@ -5902,7 +6819,8 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 0
+      "relatedCount": 0,
+      "previousStatus": "review"
     },
     {
       "id": "20261219-okinawa-times-7f4fcfb50d",
@@ -9746,7 +10664,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "90d810ec119d2235f27b",
@@ -9756,7 +10674,7 @@
         "守り神迫力の演舞に指笛や声援第38回全島獅子舞フェスティバル写真複数あり"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-23T09:57:54.675859+09:00",
@@ -9794,7 +10712,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "90d810ec119d2235f27b",
@@ -9804,7 +10722,7 @@
         "守り神迫力の演舞に指笛や声援第38回全島獅子舞フェスティバル写真複数あり"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-18T09:07:13.913318+09:00",
@@ -10601,7 +11519,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "474a1b6e56eb9c2b8f32",
@@ -10611,7 +11529,7 @@
         "迫力ある仁王立ち来場者を魅了沖縄うるま市で全島獅子舞フェスティバル7団体が勇壮な舞を披露"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-21T09:06:26.521093+09:00",
@@ -10649,7 +11567,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "474a1b6e56eb9c2b8f32",
@@ -10659,7 +11577,7 @@
         "迫力ある仁王立ち来場者を魅了沖縄うるま市で全島獅子舞フェスティバル7団体が勇壮な舞を披露"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-21T09:06:26.521093+09:00",
@@ -10697,7 +11615,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "474a1b6e56eb9c2b8f32",
@@ -10707,7 +11625,7 @@
         "迫力ある仁王立ち来場者を魅了沖縄うるま市で全島獅子舞フェスティバル7団体が勇壮な舞を披露"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-21T09:06:26.521093+09:00",
@@ -10745,7 +11663,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "474a1b6e56eb9c2b8f32",
@@ -10755,7 +11673,7 @@
         "迫力ある仁王立ち来場者を魅了沖縄うるま市で全島獅子舞フェスティバル7団体が勇壮な舞を披露"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-21T09:06:26.521093+09:00",
@@ -10841,7 +11759,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "474a1b6e56eb9c2b8f32",
@@ -10851,7 +11769,7 @@
         "迫力ある仁王立ち来場者を魅了沖縄うるま市で全島獅子舞フェスティバル7団体が勇壮な舞を披露"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-21T09:06:26.521093+09:00",
@@ -11640,10 +12558,12 @@
         "うるま市等の公式発信"
       ],
       "confidence": 75,
-      "status": "duplicate",
+      "status": "expired",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合",
+        "掲載・判断期間を過ぎたため監査記録へ移動",
+        "同じ内容の記事46件を代表記事へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "322b21caf6e90000a480",
@@ -11653,8 +12573,9 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市"
       ],
       "relatedUrls": [
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nUU5WemZud1M1UVplbmJsYVdiTkFIbEhsbUw4cTVTZ242Sl9ZelpmYzdNUG12eGN3WmdULU5nOFNvMDYzZjRrbGN1ZFlyTkFSMDZ3cVlhV3g1Q3o5QVE?oc=5",
+        "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBJQXlnZk90WGZmWHJxaE14NUVkUmFpQVprRm5Ia1RWVkp0elI3Y3ZqMmVsRWtrWjk4N3R3?oc=5",
         "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xT2N3NE5aaERkR0huQzMyYW5HODhMQ24yb2ZMdzI1UDZqQzJSTTV1OHRzTzhKM0RwUFV2Q3lEUFhnMzlHZ3UxTzFiYXpaQmtrX3hfR2JqajNFOW1BZFE?oc=5",
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nUU5WemZud1M1UVplbmJsYVdiTkFIbEhsbUw4cTVTZ242Sl9ZelpmYzdNUG12eGN3WmdULU5nOFNvMDYzZjRrbGN1ZFlyTkFSMDZ3cVlhV3g1Q3o5QVE?oc=5",
         "https://news.google.com/rss/articles/CBMifEFVX3lxTE83OVRpTlF2SFkwVjdNeGU5WDJyMWFkN21EdHBTd25tQmc5VGlnMGVJQVRINFhnS3FNdmNhR21FVVJMVnhXMDRtc2hIU3lFOFFVM0VfRHlDVk9rSjkwUW80a25aVkZiNzNWQXVZSkRGQ0xLSnduZDZGc3N6Sko?oc=5",
         "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSZTBaU2hSU2NyUUNxYWNTWHN3OVFsa3I5MEJYZlRodFpkd0xKOUMxbUpvenB5aC1qaFpUS2ZQYlVaOWdZMVpYZEZSdmpPUC1udkFSb2lGMnZzck9uQ3RnYmp4dGxWR0JHQTZidHM3OGJLNi1sNnAzcUJ1bVVhb0E?oc=5",
         "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkZIbjRwdFRWZmgwV0dYSVg3UEtQV1NLOC02QlZYeFRaM0RELUktOWxPRHN1aXdHVFdJMk9NVVgzYnZ4RExmN2RuTUg0S2lmY2cwaTB5XzNVZGtBbGJCZFJyMWNnVi1zdTVKNzVqUEtXTm5SQXpaUGpwWk4zaERnQnZvNW1DZUR1cDRfVzJR?oc=5",
@@ -11675,7 +12596,7 @@
         "eventEndsAt": null,
         "venue": ""
       },
-      "relatedCount": 44,
+      "relatedCount": 46,
       "previousStatus": "duplicate"
     },
     {
@@ -12109,7 +13030,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "fc3c88f439b871e9a176",
@@ -12125,7 +13046,7 @@
         "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IUlF4bkpYb1I5VzBWb1NwdnVEaWpVeUZ1VXItTzc2cHotT2lOTHJQSEthbmk3cHpHb1dpUWZJZmh3SEFUbzVWaDkwcw?oc=5",
         "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84dXJTSTdxNUFxaWxPNDRxdTNJUHRYcEFDQ2ZxcXFob0JPMFhPdXhxcTZabTJXT0ZLcFNDbm9DN0ZKTzNOZnk3Y08wZy1MdE1rT1VvQTBkNVdwekJQeUE?oc=5"
       ],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-13T17:58:01.377550+09:00",
@@ -12169,7 +13090,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "fc3c88f439b871e9a176",
@@ -12179,7 +13100,7 @@
         "第38回全島獅子舞フェスティバル"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-13T17:58:01.377550+09:00",
@@ -12221,7 +13142,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "fc3c88f439b871e9a176",
@@ -12231,7 +13152,7 @@
         "第38回全島獅子舞フェスティバル"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-13T17:58:01.377550+09:00",
@@ -12273,7 +13194,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "fc3c88f439b871e9a176",
@@ -12289,7 +13210,7 @@
         "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IUlF4bkpYb1I5VzBWb1NwdnVEaWpVeUZ1VXItTzc2cHotT2lOTHJQSEthbmk3cHpHb1dpUWZJZmh3SEFUbzVWaDkwcw?oc=5",
         "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84dXJTSTdxNUFxaWxPNDRxdTNJUHRYcEFDQ2ZxcXFob0JPMFhPdXhxcTZabTJXT0ZLcFNDbm9DN0ZKTzNOZnk3Y08wZy1MdE1rT1VvQTBkNVdwekJQeUE?oc=5"
       ],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-12T19:51:46.708714+09:00",
@@ -12332,7 +13253,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "fc3c88f439b871e9a176",
@@ -12342,7 +13263,7 @@
         "第38回全島獅子舞フェスティバル"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-04T05:50:03.864664+09:00",
@@ -17441,7 +18362,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "053f7fb984a6f6e9643f",
@@ -17451,7 +18372,7 @@
         "地域の伝統芸能間近で体感12月13日に全島獅子舞フェスティバル県内7団体が迫力の演舞うるま市の石川会館yahooニュース"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-11T19:45:17.143088+09:00",
@@ -17493,7 +18414,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "053f7fb984a6f6e9643f",
@@ -17503,7 +18424,7 @@
         "地域の伝統芸能間近で体感12月13日に全島獅子舞フェスティバル県内7団体が迫力の演舞うるま市の石川会館yahooニュース"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-11T19:45:17.143088+09:00",
@@ -17545,7 +18466,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "f1dafe0c409f11f45479",
@@ -17555,7 +18476,7 @@
         "地域の伝統芸能間近で体感12月13日に全島獅子舞フェスティバル県内7団体が迫力の演舞うるま市の石川会館yahooニュース"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-11T19:45:17.143088+09:00",
@@ -17984,7 +18905,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "8aeee4b067d890c7c47f",
@@ -17994,7 +18915,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市公式ホームページ"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-05T11:44:23.044217+09:00",
@@ -18034,7 +18955,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "8aeee4b067d890c7c47f",
@@ -18050,7 +18971,7 @@
         "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IUlF4bkpYb1I5VzBWb1NwdnVEaWpVeUZ1VXItTzc2cHotT2lOTHJQSEthbmk3cHpHb1dpUWZJZmh3SEFUbzVWaDkwcw?oc=5",
         "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84dXJTSTdxNUFxaWxPNDRxdTNJUHRYcEFDQ2ZxcXFob0JPMFhPdXhxcTZabTJXT0ZLcFNDbm9DN0ZKTzNOZnk3Y08wZy1MdE1rT1VvQTBkNVdwekJQeUE?oc=5"
       ],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-05T11:44:23.044217+09:00",
@@ -18089,7 +19010,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "8aeee4b067d890c7c47f",
@@ -18099,7 +19020,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市公式ホームページ"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-05T11:44:23.044217+09:00",
@@ -18137,7 +19058,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "8aeee4b067d890c7c47f",
@@ -18147,7 +19068,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市公式ホームページ"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-05T11:44:23.044217+09:00",
@@ -18185,7 +19106,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "8aeee4b067d890c7c47f",
@@ -18195,7 +19116,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市公式ホームページ"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-05T11:44:23.044217+09:00",
@@ -18233,7 +19154,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "8aeee4b067d890c7c47f",
@@ -18243,7 +19164,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市公式ホームページ"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-05T11:44:23.044217+09:00",
@@ -18281,7 +19202,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "8aeee4b067d890c7c47f",
@@ -18291,7 +19212,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市公式ホームページ"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-05T11:44:23.044217+09:00",
@@ -18329,7 +19250,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "8aeee4b067d890c7c47f",
@@ -18339,7 +19260,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市公式ホームページ"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-05T11:44:23.044217+09:00",
@@ -18480,7 +19401,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "c5ac7acf61dbcf142b23",
@@ -18490,7 +19411,7 @@
         "地域の伝統芸能間近で体感12月13日に全島獅子舞フェスティバル県内7団体が迫力の演舞うるま市の石川会館47news"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-10T18:10:00.178917+09:00",
@@ -18532,7 +19453,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "99af0e192dae6334730f",
@@ -18542,7 +19463,7 @@
         "地域の伝統芸能間近で体感12月13日に全島獅子舞フェスティバル県内7団体が迫力の演舞うるま市の石川会館"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-10T18:10:00.178917+09:00",
@@ -18584,7 +19505,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "99af0e192dae6334730f",
@@ -18594,7 +19515,7 @@
         "地域の伝統芸能間近で体感12月13日に全島獅子舞フェスティバル県内7団体が迫力の演舞うるま市の石川会館"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-10T18:10:00.178917+09:00",
@@ -18636,7 +19557,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "99af0e192dae6334730f",
@@ -18646,7 +19567,7 @@
         "地域の伝統芸能間近で体感12月13日に全島獅子舞フェスティバル県内7団体が迫力の演舞うるま市の石川会館"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-08T15:57:41.143830+09:00",
@@ -19048,14 +19969,14 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "96202d830433d8e146f6",
       "facilityId": null,
       "eventMarkers": [],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-04T05:50:03.864664+09:00",
@@ -19434,7 +20355,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "322b21caf6e90000a480",
@@ -19444,7 +20365,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-09T14:16:44.399009+09:00",
@@ -19484,7 +20405,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "322b21caf6e90000a480",
@@ -19500,7 +20421,7 @@
         "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84dXJTSTdxNUFxaWxPNDRxdTNJUHRYcEFDQ2ZxcXFob0JPMFhPdXhxcTZabTJXT0ZLcFNDbm9DN0ZKTzNOZnk3Y08wZy1MdE1rT1VvQTBkNVdwekJQeUE?oc=5",
         "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkZIbjRwdFRWZmgwV0dYSVg3UEtQV1NLOC02QlZYeFRaM0RELUktOWxPRHN1aXdHVFdJMk9NVVgzYnZ4RExmN2RuTUg0S2lmY2cwaTB5XzNVZGtBbGJCZFJyMWNnVi1zdTVKNzVqUEtXTm5SQXpaUGpwWk4zaERnQnZvNW1DZUR1cDRfVzJR?oc=5"
       ],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-09T14:16:44.399009+09:00",
@@ -19539,7 +20460,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "322b21caf6e90000a480",
@@ -19549,7 +20470,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-09T14:16:44.399009+09:00",
@@ -19587,7 +20508,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "322b21caf6e90000a480",
@@ -19597,7 +20518,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-09T14:16:44.399009+09:00",
@@ -19635,7 +20556,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "322b21caf6e90000a480",
@@ -19645,7 +20566,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-09T14:16:44.399009+09:00",
@@ -19683,7 +20604,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "322b21caf6e90000a480",
@@ -19693,7 +20614,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-09T14:16:44.399009+09:00",
@@ -19731,7 +20652,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "322b21caf6e90000a480",
@@ -19741,7 +20662,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-09T14:16:44.399009+09:00",
@@ -19779,7 +20700,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "322b21caf6e90000a480",
@@ -19789,7 +20710,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-08T15:57:41.143830+09:00",
@@ -19827,7 +20748,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "8aeee4b067d890c7c47f",
@@ -19837,7 +20758,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市公式ホームページ"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-07T11:12:45.123329+09:00",
@@ -19877,7 +20798,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "8aeee4b067d890c7c47f",
@@ -19892,7 +20813,7 @@
         "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84dXJTSTdxNUFxaWxPNDRxdTNJUHRYcEFDQ2ZxcXFob0JPMFhPdXhxcTZabTJXT0ZLcFNDbm9DN0ZKTzNOZnk3Y08wZy1MdE1rT1VvQTBkNVdwekJQeUE?oc=5",
         "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkZIbjRwdFRWZmgwV0dYSVg3UEtQV1NLOC02QlZYeFRaM0RELUktOWxPRHN1aXdHVFdJMk9NVVgzYnZ4RExmN2RuTUg0S2lmY2cwaTB5XzNVZGtBbGJCZFJyMWNnVi1zdTVKNzVqUEtXTm5SQXpaUGpwWk4zaERnQnZvNW1DZUR1cDRfVzJR?oc=5"
       ],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-07T11:12:45.123329+09:00",
@@ -19931,7 +20852,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "8aeee4b067d890c7c47f",
@@ -19941,7 +20862,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市公式ホームページ"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-07T11:12:45.123329+09:00",
@@ -19979,7 +20900,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "8aeee4b067d890c7c47f",
@@ -19989,7 +20910,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市公式ホームページ"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-07T11:12:45.123329+09:00",
@@ -20027,7 +20948,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "8aeee4b067d890c7c47f",
@@ -20037,7 +20958,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市公式ホームページ"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-07T11:12:45.123329+09:00",
@@ -20075,7 +20996,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "8aeee4b067d890c7c47f",
@@ -20085,7 +21006,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市公式ホームページ"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-07T11:12:45.123329+09:00",
@@ -20123,7 +21044,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "8aeee4b067d890c7c47f",
@@ -20133,7 +21054,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市公式ホームページ"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-07T11:12:45.123329+09:00",
@@ -20171,7 +21092,7 @@
       "status": "duplicate",
       "requiresReview": false,
       "reviewReasons": [
-        "同じ内容として代表記事「うるま市具志川の獅子舞@第38回 全島獅子舞フェスティバル - Howl.link」へ統合"
+        "同じ内容として代表記事「第38回全島獅子舞フェスティバル開催のお知らせ - うるま市」へ統合"
       ],
       "fingerprint": "4be2d758ef790a2cc343",
       "articleFingerprint": "8aeee4b067d890c7c47f",
@@ -20181,7 +21102,7 @@
         "第38回全島獅子舞フェスティバル開催のお知らせうるま市公式ホームページ"
       ],
       "relatedUrls": [],
-      "duplicateOf": "20261219-region-facility-ishikawa-ishikawa-hall-fd656cd918",
+      "duplicateOf": "20261213-uruma-city-322b21caf6",
       "contentCheck": {
         "status": "unavailable",
         "checkedAt": "2026-12-07T11:12:45.123329+09:00",
@@ -26907,1113 +27828,6 @@
       },
       "relatedCount": 0,
       "previousStatus": "review"
-    },
-    {
-      "id": "20261127-okinawa-times-fea1d5a3aa",
-      "title": "訓練は電波地誌調査 陸自公表 うるまの公園使用 - 沖縄タイムス社",
-      "displayTitle": "訓練は電波地誌調査 陸自公表 うるまの公園使用",
-      "summary": "訓練は電波地誌調査 陸自公表 うるまの公園使用 沖縄タイムス社",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jVVJ6dG5zeGVfQVA5X19uOUFTMzF1QTlWSjdDc2JLcUIyMWNpNm5LblNkQnJxVjBaNmdSWlRWSWtUS1dwYXo3Q2NDTV83T2VSemNLNTJQYUxMYWphR2c?oc=5",
-      "sourceId": "okinawa-times",
-      "sourceName": "沖縄タイムス",
-      "sourceType": "media",
-      "publishedAt": "2026-11-27T08:58:11+09:00",
-      "discoveredAt": "2026-11-27T12:26:18.997961+09:00",
-      "checkedAt": "2026-11-29T10:49:02.000119+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-04T23:59:59+09:00",
-      "category": "news",
-      "localScore": 0,
-      "localEvidence": [],
-      "confidence": 65,
-      "status": "expired",
-      "requiresReview": false,
-      "reviewReasons": [
-        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
-        "石川地区との関連根拠が不足",
-        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "掲載・判断期間を過ぎたため監査記録へ移動"
-      ],
-      "fingerprint": "8d09e338897dc347f323",
-      "articleFingerprint": "fea1d5a3aa3ca3b28948",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [],
-      "duplicateOf": null,
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-11-29T10:49:02.000119+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jVVJ6dG5zeGVfQVA5X19uOUFTMzF1QTlWSjdDc2JLcUIyMWNpNm5LblNkQnJxVjBaNmdSWlRWSWtUS1dwYXo3Q2NDTV83T2VSemNLNTJQYUxMYWphR2c?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jVVJ6dG5zeGVfQVA5X19uOUFTMzF1QTlWSjdDc2JLcUIyMWNpNm5LblNkQnJxVjBaNmdSWlRWSWtUS1dwYXo3Q2NDTV83T2VSemNLNTJQYUxMYWphR2c",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "relatedCount": 0,
-      "previousStatus": "review"
-    },
-    {
-      "id": "20261127-region-theme-ishikawa-ishikawa-community-traditions-356659d246",
-      "title": "写真：鈴木唯人、先制点をアシスト 欧州カンファレンスリーグ - 沖縄タイムス社",
-      "displayTitle": "鈴木唯人、先制点をアシスト 欧州カンファレンスリーグ",
-      "summary": "写真：鈴木唯人、先制点をアシスト 欧州カンファレンスリーグ 沖縄タイムス社",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lLVVKSnZvX3Y3Yl9BZnVuRGRkXzFiYkwxZG5zY0JSNVRDQTA5RWRaNzNsRFlydDlIbjlKVGtpdXRKOEFNV3pnTklrT3JsemEwdE5QZjdSUUJTYUZlYUUxMjJua3BKdw?oc=5",
-      "sourceId": "region-theme-ishikawa-ishikawa-community-traditions",
-      "sourceName": "石川固有テーマ：石川地区の自治会行事・伝統芸能",
-      "sourceType": "discovery",
-      "publishedAt": "2026-11-27T08:47:10+09:00",
-      "discoveredAt": "2026-12-03T01:32:57.002983+09:00",
-      "checkedAt": "2026-12-03T01:32:57.002983+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-04T23:59:59+09:00",
-      "category": "news",
-      "localScore": 35,
-      "localEvidence": [
-        "取得元候補：石川固有テーマ：石川地区の自治会行事・伝統芸能"
-      ],
-      "confidence": 45,
-      "status": "expired",
-      "requiresReview": false,
-      "reviewReasons": [
-        "地域固有テーマ専用検索で発見したが、記事内の地域文脈確認が必要",
-        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
-        "石川地区との関係を確認できないため記録",
-        "石川地区との関係を確定できないため判断保留",
-        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "掲載・判断期間を過ぎたため監査記録へ移動"
-      ],
-      "fingerprint": "8854afe9cc6c47239889",
-      "articleFingerprint": "356659d24609921c6fbd",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [],
-      "duplicateOf": null,
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-12-03T01:32:57.002983+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lLVVKSnZvX3Y3Yl9BZnVuRGRkXzFiYkwxZG5zY0JSNVRDQTA5RWRaNzNsRFlydDlIbjlKVGtpdXRKOEFNV3pnTklrT3JsemEwdE5QZjdSUUJTYUZlYUUxMjJua3BKdw?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lLVVKSnZvX3Y3Yl9BZnVuRGRkXzFiYkwxZG5zY0JSNVRDQTA5RWRaNzNsRFlydDlIbjlKVGtpdXRKOEFNV3pnTklrT3JsemEwdE5QZjdSUUJTYUZlYUUxMjJua3BKdw",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "relatedCount": 0,
-      "previousStatus": "review"
-    },
-    {
-      "id": "20261127-ryukyu-shimpo-27c9d1098a",
-      "title": "事務所立ち寄った後に急襲か 福岡駐輪場刺殺、逃走の男 - 琉球新報デジタル",
-      "displayTitle": "事務所立ち寄った後に急襲か 福岡駐輪場刺殺、逃走の男",
-      "summary": "事務所立ち寄った後に急襲か 福岡駐輪場刺殺、逃走の男 琉球新報デジタル",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45NnhBel8zY0FMNXp1WmVXbDJDWEhXLTA1THN1LXJlcDYxU0U0Rm02M2llYkpROEVoUXFXWG1GWTJqOE9kZ0tETGhaenc5VzYyS1ZqYUZjQlptQkRM?oc=5",
-      "sourceId": "ryukyu-shimpo",
-      "sourceName": "琉球新報",
-      "sourceType": "media",
-      "publishedAt": "2026-11-27T06:19:12+09:00",
-      "discoveredAt": "2026-11-29T10:49:02.000119+09:00",
-      "checkedAt": "2026-12-04T05:50:03.864664+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-04T23:59:59+09:00",
-      "category": "news",
-      "localScore": 0,
-      "localEvidence": [],
-      "confidence": 65,
-      "status": "expired",
-      "requiresReview": false,
-      "reviewReasons": [
-        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
-        "石川地区との関連根拠が不足",
-        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "同じ内容の記事1件を代表記事へ統合",
-        "掲載・判断期間を過ぎたため監査記録へ移動"
-      ],
-      "fingerprint": "c97d6467edaa078f347e",
-      "articleFingerprint": "27c9d1098a10fdbfd6e9",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [],
-      "duplicateOf": null,
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-12-04T05:50:03.864664+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45NnhBel8zY0FMNXp1WmVXbDJDWEhXLTA1THN1LXJlcDYxU0U0Rm02M2llYkpROEVoUXFXWG1GWTJqOE9kZ0tETGhaenc5VzYyS1ZqYUZjQlptQkRM?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45NnhBel8zY0FMNXp1WmVXbDJDWEhXLTA1THN1LXJlcDYxU0U0Rm02M2llYkpROEVoUXFXWG1GWTJqOE9kZ0tETGhaenc5VzYyS1ZqYUZjQlptQkRM",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "relatedCount": 1,
-      "previousStatus": "review"
-    },
-    {
-      "id": "20261127-ryukyu-shimpo-5b280c138a",
-      "title": "逃走の男、突然襲ったか 目立った防御創なし - 琉球新報デジタル",
-      "displayTitle": "逃走の男、突然襲ったか 目立った防御創なし",
-      "summary": "逃走の男、突然襲ったか 目立った防御創なし 琉球新報デジタル",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45NnhBel8zY0FMNXp1WmVXbDJDWEhXLTA1THN1LXJlcDYxU0U0Rm02M2llYkpROEVoUXFXWG1GWTJqOE9kZ0tETGhaenc5VzYyS1ZqYUZjQlptQkRM?oc=5",
-      "sourceId": "ryukyu-shimpo",
-      "sourceName": "琉球新報",
-      "sourceType": "media",
-      "publishedAt": "2026-11-27T06:19:12+09:00",
-      "discoveredAt": "2026-11-27T12:26:18.997961+09:00",
-      "checkedAt": "2026-11-27T12:26:18.997961+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-04T23:59:59+09:00",
-      "category": "news",
-      "localScore": 0,
-      "localEvidence": [],
-      "confidence": 65,
-      "status": "duplicate",
-      "requiresReview": false,
-      "reviewReasons": [
-        "同じ内容として代表記事「事務所立ち寄った後に急襲か 福岡駐輪場刺殺、逃走の男」へ統合"
-      ],
-      "fingerprint": "c97d6467edaa078f347e",
-      "articleFingerprint": "5b280c138a0c5c42dea5",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [],
-      "duplicateOf": "20261127-ryukyu-shimpo-27c9d1098a",
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-11-27T12:26:18.997961+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45NnhBel8zY0FMNXp1WmVXbDJDWEhXLTA1THN1LXJlcDYxU0U0Rm02M2llYkpROEVoUXFXWG1GWTJqOE9kZ0tETGhaenc5VzYyS1ZqYUZjQlptQkRM?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45NnhBel8zY0FMNXp1WmVXbDJDWEhXLTA1THN1LXJlcDYxU0U0Rm02M2llYkpROEVoUXFXWG1GWTJqOE9kZ0tETGhaenc5VzYyS1ZqYUZjQlptQkRM",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "relatedCount": 0,
-      "previousStatus": "duplicate"
-    },
-    {
-      "id": "20261127-ryukyu-shimpo-3eb5d12ba4",
-      "title": "顔や首に傷多数 福岡の刺殺事件 - 琉球新報デジタル",
-      "displayTitle": "顔や首に傷多数 福岡の刺殺事件",
-      "summary": "顔や首に傷多数 福岡の刺殺事件 琉球新報デジタル",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWUEdzMEN1NlRXNDdfN19nVk5TemtRLVMySjNDZXR2UnJHb3lFWENnSkFQaF9GNUtqNUVBTmdBTjYxaTNMY20yVzZ5LXJVZ2M1RVp0bXlMeHBjTHNxbUJlcw?oc=5",
-      "sourceId": "ryukyu-shimpo",
-      "sourceName": "琉球新報",
-      "sourceType": "media",
-      "publishedAt": "2026-11-27T05:00:00+09:00",
-      "discoveredAt": "2026-11-27T12:26:18.997961+09:00",
-      "checkedAt": "2026-12-03T01:32:57.002983+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-04T23:59:59+09:00",
-      "category": "news",
-      "localScore": 0,
-      "localEvidence": [],
-      "confidence": 65,
-      "status": "expired",
-      "requiresReview": false,
-      "reviewReasons": [
-        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
-        "石川地区との関連根拠が不足",
-        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "掲載・判断期間を過ぎたため監査記録へ移動"
-      ],
-      "fingerprint": "e86703065f6b3f343e6b",
-      "articleFingerprint": "3eb5d12ba4e1662c1c9a",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [],
-      "duplicateOf": null,
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-12-03T01:32:57.002983+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWUEdzMEN1NlRXNDdfN19nVk5TemtRLVMySjNDZXR2UnJHb3lFWENnSkFQaF9GNUtqNUVBTmdBTjYxaTNMY20yVzZ5LXJVZ2M1RVp0bXlMeHBjTHNxbUJlcw?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWUEdzMEN1NlRXNDdfN19nVk5TemtRLVMySjNDZXR2UnJHb3lFWENnSkFQaF9GNUtqNUVBTmdBTjYxaTNMY20yVzZ5LXJVZ2M1RVp0bXlMeHBjTHNxbUJlcw",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "relatedCount": 0,
-      "previousStatus": "review"
-    },
-    {
-      "id": "20261127-google-news-ishikawa-b20c7bc499",
-      "title": "陸自、石川展望台で電波調査 事前周知なしか うるま・沖縄 - 琉球新報デジタル",
-      "displayTitle": "陸自、石川展望台で電波調査 事前周知なしか うるま・沖縄",
-      "summary": "陸自、石川展望台で電波調査 事前周知なしか うるま・沖縄 琉球新報デジタル",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiMVNqYlZHV1pQN1BFQ0d4bjRPUnZMN3VSekw1RS1Kc2NWV1JXa1prSnlKUDFiRUg2ai0wZHBuV0o4WTZFbnY5MllmRUY2NV9rdVVvYmkwdWFoNkg5NndRQw?oc=5",
-      "sourceId": "google-news-ishikawa",
-      "sourceName": "Google ニュース（うるま市 石川）",
-      "sourceType": "discovery",
-      "publishedAt": "2026-11-27T05:00:00+09:00",
-      "discoveredAt": "2026-11-27T12:26:18.997961+09:00",
-      "checkedAt": "2026-12-01T18:40:56.817395+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-04T23:59:59+09:00",
-      "category": "news",
-      "localScore": 25,
-      "localEvidence": [
-        "石川"
-      ],
-      "confidence": 45,
-      "status": "duplicate",
-      "requiresReview": false,
-      "reviewReasons": [
-        "同じ内容として代表記事「陸自、石川展望台で電波調査 事前周知なしか うるま・沖縄」へ統合"
-      ],
-      "fingerprint": "6d4af08e279835da93f3",
-      "articleFingerprint": "b20c7bc4994abee079f0",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [],
-      "duplicateOf": "20261127-ryukyu-shimpo-b20c7bc499",
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-12-01T18:40:56.817395+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiMVNqYlZHV1pQN1BFQ0d4bjRPUnZMN3VSekw1RS1Kc2NWV1JXa1prSnlKUDFiRUg2ai0wZHBuV0o4WTZFbnY5MllmRUY2NV9rdVVvYmkwdWFoNkg5NndRQw?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiMVNqYlZHV1pQN1BFQ0d4bjRPUnZMN3VSekw1RS1Kc2NWV1JXa1prSnlKUDFiRUg2ai0wZHBuV0o4WTZFbnY5MllmRUY2NV9rdVVvYmkwdWFoNkg5NndRQw",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "previousStatus": "duplicate"
-    },
-    {
-      "id": "20261127-ryukyu-shimpo-b20c7bc499",
-      "title": "陸自、石川展望台で電波調査 事前周知なしか うるま・沖縄 - 琉球新報デジタル",
-      "displayTitle": "陸自、石川展望台で電波調査 事前周知なしか うるま・沖縄",
-      "summary": "陸自、石川展望台で電波調査 事前周知なしか うるま・沖縄 琉球新報デジタル",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiMVNqYlZHV1pQN1BFQ0d4bjRPUnZMN3VSekw1RS1Kc2NWV1JXa1prSnlKUDFiRUg2ai0wZHBuV0o4WTZFbnY5MllmRUY2NV9rdVVvYmkwdWFoNkg5NndRQw?oc=5",
-      "sourceId": "ryukyu-shimpo",
-      "sourceName": "琉球新報",
-      "sourceType": "media",
-      "publishedAt": "2026-11-27T05:00:00+09:00",
-      "discoveredAt": "2026-11-27T12:26:18.997961+09:00",
-      "checkedAt": "2026-12-01T18:40:56.817395+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-04T23:59:59+09:00",
-      "category": "news",
-      "localScore": 25,
-      "localEvidence": [
-        "石川"
-      ],
-      "confidence": 65,
-      "status": "expired",
-      "requiresReview": false,
-      "reviewReasons": [
-        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
-        "石川地区との関連根拠が不足",
-        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "同じ内容の記事2件を代表記事へ統合",
-        "掲載・判断期間を過ぎたため監査記録へ移動"
-      ],
-      "fingerprint": "6d4af08e279835da93f3",
-      "articleFingerprint": "b20c7bc4994abee079f0",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [],
-      "duplicateOf": null,
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-12-01T18:40:56.817395+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiMVNqYlZHV1pQN1BFQ0d4bjRPUnZMN3VSekw1RS1Kc2NWV1JXa1prSnlKUDFiRUg2ai0wZHBuV0o4WTZFbnY5MllmRUY2NV9rdVVvYmkwdWFoNkg5NndRQw?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiMVNqYlZHV1pQN1BFQ0d4bjRPUnZMN3VSekw1RS1Kc2NWV1JXa1prSnlKUDFiRUg2ai0wZHBuV0o4WTZFbnY5MllmRUY2NV9rdVVvYmkwdWFoNkg5NndRQw",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "relatedCount": 2,
-      "previousStatus": "review"
-    },
-    {
-      "id": "20261127-region-discovery-ishikawa-safety-b20c7bc499",
-      "title": "陸自、石川展望台で電波調査 事前周知なしか うるま・沖縄 - 琉球新報デジタル",
-      "displayTitle": "陸自、石川展望台で電波調査 事前周知なしか うるま・沖縄",
-      "summary": "陸自、石川展望台で電波調査 事前周知なしか うるま・沖縄 琉球新報デジタル",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiMVNqYlZHV1pQN1BFQ0d4bjRPUnZMN3VSekw1RS1Kc2NWV1JXa1prSnlKUDFiRUg2ai0wZHBuV0o4WTZFbnY5MllmRUY2NV9rdVVvYmkwdWFoNkg5NndRQw?oc=5",
-      "sourceId": "region-discovery-ishikawa-safety",
-      "sourceName": "石川：防災・安全",
-      "sourceType": "discovery",
-      "publishedAt": "2026-11-27T05:00:00+09:00",
-      "discoveredAt": "2026-12-01T18:40:56.817395+09:00",
-      "checkedAt": "2026-12-01T18:40:56.817395+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-04T23:59:59+09:00",
-      "category": "news",
-      "localScore": 25,
-      "localEvidence": [
-        "石川"
-      ],
-      "confidence": 45,
-      "status": "duplicate",
-      "requiresReview": false,
-      "reviewReasons": [
-        "同じ内容として代表記事「陸自、石川展望台で電波調査 事前周知なしか うるま・沖縄」へ統合"
-      ],
-      "fingerprint": "6d4af08e279835da93f3",
-      "articleFingerprint": "b20c7bc4994abee079f0",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [],
-      "duplicateOf": "20261127-ryukyu-shimpo-b20c7bc499",
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-12-01T18:40:56.817395+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiMVNqYlZHV1pQN1BFQ0d4bjRPUnZMN3VSekw1RS1Kc2NWV1JXa1prSnlKUDFiRUg2ai0wZHBuV0o4WTZFbnY5MllmRUY2NV9rdVVvYmkwdWFoNkg5NndRQw?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiMVNqYlZHV1pQN1BFQ0d4bjRPUnZMN3VSekw1RS1Kc2NWV1JXa1prSnlKUDFiRUg2ai0wZHBuV0o4WTZFbnY5MllmRUY2NV9rdVVvYmkwdWFoNkg5NndRQw",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "previousStatus": "duplicate"
-    },
-    {
-      "id": "20261127-okinawa-times-88cac3e9f3",
-      "title": "［献血］ - 沖縄タイムス社",
-      "displayTitle": "[献血]",
-      "summary": "［献血］ 沖縄タイムス社",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OT19BVU50anpVaE5UbnNDMTI0clJuSklOTzloSzNlTlcwNThka0o0RDM0ZkdybnBWZ1dJSzc2REp1Z3BYWGdReWlTWjBWNFV4Z1BvX2h5UURrbzRXMFE?oc=5",
-      "sourceId": "okinawa-times",
-      "sourceName": "沖縄タイムス",
-      "sourceType": "media",
-      "publishedAt": "2026-11-27T03:57:00+09:00",
-      "discoveredAt": "2026-11-27T12:26:18.997961+09:00",
-      "checkedAt": "2026-11-29T10:49:02.000119+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-04T23:59:59+09:00",
-      "category": "news",
-      "localScore": 0,
-      "localEvidence": [],
-      "confidence": 65,
-      "status": "duplicate",
-      "requiresReview": false,
-      "reviewReasons": [
-        "同じ内容として代表記事「[献血]」へ統合"
-      ],
-      "fingerprint": "91a0f5f65fa7a75a2f70",
-      "articleFingerprint": "88cac3e9f3c781cc3208",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80Y2lLdEN3Ni1fRFNpRV9UR2x1NmsybXl2ZmY1VV9IOVRCaUdXTWdVeHdnS1JOZ29pWlgteUNBS1N3ckZrRmhkaWZzeHo5U3JYTTJ1bnNBRXlNcENuS0E?oc=5"
-      ],
-      "duplicateOf": "20261221-okinawa-times-aeae1fbc0a",
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-11-29T10:49:02.000119+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OT19BVU50anpVaE5UbnNDMTI0clJuSklOTzloSzNlTlcwNThka0o0RDM0ZkdybnBWZ1dJSzc2REp1Z3BYWGdReWlTWjBWNFV4Z1BvX2h5UURrbzRXMFE?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OT19BVU50anpVaE5UbnNDMTI0clJuSklOTzloSzNlTlcwNThka0o0RDM0ZkdybnBWZ1dJSzc2REp1Z3BYWGdReWlTWjBWNFV4Z1BvX2h5UURrbzRXMFE",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "relatedCount": 0,
-      "previousStatus": "duplicate"
-    },
-    {
-      "id": "20261127-ryukyu-shimpo-773cfc6272",
-      "title": "震度＝気象庁発表（２７日０時１４分）震度順・市区町村別 ：地震 - 琉球新報デジタル",
-      "displayTitle": "震度=気象庁発表(27日0時14分)震度順・市区町村別 :地震",
-      "summary": "震度＝気象庁発表（２７日０時１４分）震度順・市区町村別 ：地震 琉球新報デジタル",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xSVNDa3MycnpnTDg0cW9vTUlsVGhocFBfX1V1dm1nbG9jYUQ3WEZIN2lHbnRGVURoWVpTa1pfX09GMWdpdjR0Y3ducE4yYzVjaTZZWXVxTGpOeE1q?oc=5",
-      "sourceId": "ryukyu-shimpo",
-      "sourceName": "琉球新報",
-      "sourceType": "media",
-      "publishedAt": "2026-11-27T00:14:27+09:00",
-      "discoveredAt": "2026-11-27T12:26:18.997961+09:00",
-      "checkedAt": "2026-11-29T10:49:02.000119+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-04T23:59:59+09:00",
-      "category": "news",
-      "localScore": 0,
-      "localEvidence": [],
-      "confidence": 65,
-      "status": "expired",
-      "requiresReview": false,
-      "reviewReasons": [
-        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
-        "石川地区との関連根拠が不足",
-        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "掲載・判断期間を過ぎたため監査記録へ移動"
-      ],
-      "fingerprint": "d201fcb1724424563c6c",
-      "articleFingerprint": "773cfc6272f306fce4c2",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [],
-      "duplicateOf": null,
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-11-29T10:49:02.000119+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xSVNDa3MycnpnTDg0cW9vTUlsVGhocFBfX1V1dm1nbG9jYUQ3WEZIN2lHbnRGVURoWVpTa1pfX09GMWdpdjR0Y3ducE4yYzVjaTZZWXVxTGpOeE1q?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xSVNDa3MycnpnTDg0cW9vTUlsVGhocFBfX1V1dm1nbG9jYUQ3WEZIN2lHbnRGVURoWVpTa1pfX09GMWdpdjR0Y3ducE4yYzVjaTZZWXVxTGpOeE1q",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "relatedCount": 0,
-      "previousStatus": "review"
-    },
-    {
-      "id": "20261127-okinawa-times-f639358208",
-      "title": "【石川県で民間初の森林J-クレジット取引が実現】白山麓を対象に産学共同で創出した森林J-クレジットを地元企業へ売却。白山麓の豊かな自然資源を地域の産学共創で守る地域循環サイクルを形成。11月27日、金沢工業大学にて「購入認定書交付式」を開催 | Digital PR Platf - 沖縄タイムス社",
-      "displayTitle": "【石川県で民間初の森林J-クレジット取引が実現】白山麓を対象に産学共同で創出した森林J-クレジットを地元企業へ売却。白山麓の豊かな自然資源を地域の産学共創で守る地域循環サイクルを形成。11月27日、金沢工業大学にて「購入認定書交付式」を開催 | Digital PR Platf",
-      "summary": "【石川県で民間初の森林J-クレジット取引が実現】白山麓を対象に産学共同で創出した森林J-クレジットを地元企業へ売却。白山麓の豊かな自然資源を地域の産学共創で守る地域循環サイクルを形成。11月27日、金沢工業大学にて「購入認定書交付式」を開催 | Digital…",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yRUd0RnV0TGU3MHcwYkY4WU9EZTJSdUhxc0hPb2QxTm11Wm9JT0tHY1hOanktcUczSVdKYUJVVy1OZElzU3Z6d1BQeWtKc0hJemg4WE1pbXowN096aVE?oc=5",
-      "sourceId": "okinawa-times",
-      "sourceName": "沖縄タイムス",
-      "sourceType": "media",
-      "publishedAt": "2026-11-24T14:20:10+09:00",
-      "discoveredAt": "2026-11-25T12:55:12.564785+09:00",
-      "checkedAt": "2026-11-25T12:55:12.564785+09:00",
-      "eventStartsAt": "2026-11-27T00:00:00+09:00",
-      "eventEndsAt": "2026-11-27T00:00:00+09:00",
-      "expiresAt": "2026-11-27T23:59:59+09:00",
-      "category": "event",
-      "localScore": 0,
-      "localEvidence": [
-        "石川"
-      ],
-      "confidence": 65,
-      "status": "expired",
-      "requiresReview": false,
-      "reviewReasons": [
-        "対象外地域との一致を検出",
-        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
-        "石川地区との関連根拠が不足",
-        "石川地区との関連根拠が基準未満のため自動除外",
-        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "掲載・判断期間を過ぎたため監査記録へ移動"
-      ],
-      "fingerprint": "273af6b4431615229ee5",
-      "articleFingerprint": "f639358208b989b2eb57",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [],
-      "duplicateOf": null,
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-11-25T12:55:12.564785+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yRUd0RnV0TGU3MHcwYkY4WU9EZTJSdUhxc0hPb2QxTm11Wm9JT0tHY1hOanktcUczSVdKYUJVVy1OZElzU3Z6d1BQeWtKc0hJemg4WE1pbXowN096aVE?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yRUd0RnV0TGU3MHcwYkY4WU9EZTJSdUhxc0hPb2QxTm11Wm9JT0tHY1hOanktcUczSVdKYUJVVy1OZElzU3Z6d1BQeWtKc0hJemg4WE1pbXowN096aVE",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": "2026-11-27T00:00:00+09:00",
-        "eventEndsAt": "2026-11-27T00:00:00+09:00",
-        "venue": ""
-      },
-      "relatedCount": 0,
-      "previousStatus": "rejected"
-    },
-    {
-      "id": "20261126-okinawa-times-21ba1c32fd",
-      "title": "立民と再結集で意見交換か 民改小川氏、所属議員らと - 沖縄タイムス社",
-      "displayTitle": "立民と再結集で意見交換か 民改小川氏、所属議員らと",
-      "summary": "立民と再結集で意見交換か 民改小川氏、所属議員らと 沖縄タイムス社",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93MDFVaTRRMXZCNERIUjBMN1pjRXRlb1oxOVRwY3k1WXRnLVRBU0ZXSl9NcS14UWRvblNhWHBXRGp0blpJenFNMWpVYnM1TjVfNzc3eExYZjNrSGlCQkE?oc=5",
-      "sourceId": "okinawa-times",
-      "sourceName": "沖縄タイムス",
-      "sourceType": "media",
-      "publishedAt": "2026-11-26T22:05:30+09:00",
-      "discoveredAt": "2026-11-29T10:49:02.000119+09:00",
-      "checkedAt": "2026-11-29T10:49:02.000119+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-03T23:59:59+09:00",
-      "category": "news",
-      "localScore": 0,
-      "localEvidence": [],
-      "confidence": 65,
-      "status": "expired",
-      "requiresReview": false,
-      "reviewReasons": [
-        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
-        "石川地区との関連根拠が不足",
-        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "掲載・判断期間を過ぎたため監査記録へ移動"
-      ],
-      "fingerprint": "440d52596be1234e59f0",
-      "articleFingerprint": "21ba1c32fd6bf071ea8c",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [],
-      "duplicateOf": null,
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-11-29T10:49:02.000119+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93MDFVaTRRMXZCNERIUjBMN1pjRXRlb1oxOVRwY3k1WXRnLVRBU0ZXSl9NcS14UWRvblNhWHBXRGp0blpJenFNMWpVYnM1TjVfNzc3eExYZjNrSGlCQkE?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93MDFVaTRRMXZCNERIUjBMN1pjRXRlb1oxOVRwY3k1WXRnLVRBU0ZXSl9NcS14UWRvblNhWHBXRGp0blpJenFNMWpVYnM1TjVfNzc3eExYZjNrSGlCQkE",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "relatedCount": 0,
-      "previousStatus": "review"
-    },
-    {
-      "id": "20261126-okinawa-times-dc75eb4f2d",
-      "title": "地域産業集積、新たに２２件公表 石川や滋賀、未来戦略 - 沖縄タイムス社",
-      "displayTitle": "地域産業集積、新たに22件公表 石川や滋賀、未来戦略",
-      "summary": "地域産業集積、新たに２２件公表 石川や滋賀、未来戦略 沖縄タイムス社",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9helBXaTI5dFg0cmllWHJ1dE5nYzlwQ3hKdlZpYzVBQnF3Zm10ZzdEQ0ZfZzM1UkdhOTAwR1o3RXNIdm1RUlUzVHgzd202SFZzMExpWExKZXYyeTdiY3c?oc=5",
-      "sourceId": "okinawa-times",
-      "sourceName": "沖縄タイムス",
-      "sourceType": "media",
-      "publishedAt": "2026-11-26T19:50:28+09:00",
-      "discoveredAt": "2026-11-27T12:26:18.997961+09:00",
-      "checkedAt": "2026-12-03T01:32:57.002983+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-03T23:59:59+09:00",
-      "category": "news",
-      "localScore": 25,
-      "localEvidence": [
-        "石川"
-      ],
-      "confidence": 65,
-      "status": "expired",
-      "requiresReview": false,
-      "reviewReasons": [
-        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
-        "石川地区との関連根拠が不足",
-        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "同じ内容の記事1件を代表記事へ統合",
-        "掲載・判断期間を過ぎたため監査記録へ移動"
-      ],
-      "fingerprint": "71eac007698a9571a228",
-      "articleFingerprint": "dc75eb4f2d08ad6e0c89",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [
-        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CeS1UQjRpRmlQS1EtZS1MS1FhVHM4Uzc3WXRpLW9zc0dIRnJrMnBYZFB2WW9NSmpMLXhIeklXak45V1BhcGxoSmJPbjNnNEs4MEZSS1F1VWRYY2lM?oc=5"
-      ],
-      "duplicateOf": null,
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-12-03T01:32:57.002983+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9helBXaTI5dFg0cmllWHJ1dE5nYzlwQ3hKdlZpYzVBQnF3Zm10ZzdEQ0ZfZzM1UkdhOTAwR1o3RXNIdm1RUlUzVHgzd202SFZzMExpWExKZXYyeTdiY3c?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9helBXaTI5dFg0cmllWHJ1dE5nYzlwQ3hKdlZpYzVBQnF3Zm10ZzdEQ0ZfZzM1UkdhOTAwR1o3RXNIdm1RUlUzVHgzd202SFZzMExpWExKZXYyeTdiY3c",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "relatedCount": 1,
-      "previousStatus": "review"
-    },
-    {
-      "id": "20261126-ryukyu-shimpo-c07808562e",
-      "title": "地域産業集積、新たに２２件公表 石川や滋賀、未来戦略 - 琉球新報デジタル",
-      "displayTitle": "地域産業集積、新たに22件公表 石川や滋賀、未来戦略",
-      "summary": "地域産業集積、新たに２２件公表 石川や滋賀、未来戦略 琉球新報デジタル",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CeS1UQjRpRmlQS1EtZS1MS1FhVHM4Uzc3WXRpLW9zc0dIRnJrMnBYZFB2WW9NSmpMLXhIeklXak45V1BhcGxoSmJPbjNnNEs4MEZSS1F1VWRYY2lM?oc=5",
-      "sourceId": "ryukyu-shimpo",
-      "sourceName": "琉球新報",
-      "sourceType": "media",
-      "publishedAt": "2026-11-26T19:50:24+09:00",
-      "discoveredAt": "2026-11-27T12:26:18.997961+09:00",
-      "checkedAt": "2026-12-03T01:32:57.002983+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-03T23:59:59+09:00",
-      "category": "news",
-      "localScore": 0,
-      "localEvidence": [],
-      "confidence": 65,
-      "status": "duplicate",
-      "requiresReview": false,
-      "reviewReasons": [
-        "同じ内容として代表記事「地域産業集積、新たに22件公表 石川や滋賀、未来戦略」へ統合"
-      ],
-      "fingerprint": "71eac007698a9571a228",
-      "articleFingerprint": "c07808562e9fec31fa43",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [],
-      "duplicateOf": "20261126-okinawa-times-dc75eb4f2d",
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-12-03T01:32:57.002983+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CeS1UQjRpRmlQS1EtZS1MS1FhVHM4Uzc3WXRpLW9zc0dIRnJrMnBYZFB2WW9NSmpMLXhIeklXak45V1BhcGxoSmJPbjNnNEs4MEZSS1F1VWRYY2lM?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CeS1UQjRpRmlQS1EtZS1MS1FhVHM4Uzc3WXRpLW9zc0dIRnJrMnBYZFB2WW9NSmpMLXhIeklXak45V1BhcGxoSmJPbjNnNEs4MEZSS1F1VWRYY2lM",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "previousStatus": "duplicate"
-    },
-    {
-      "id": "20261126-okinawa-times-21aa34c35b",
-      "title": "岡田晃が単独首位 カシオ男子ゴルフ第１日 - 沖縄タイムス社",
-      "displayTitle": "岡田晃が単独首位 カシオ男子ゴルフ第1日",
-      "summary": "岡田晃が単独首位 カシオ男子ゴルフ第１日 沖縄タイムス社",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzWGFFeV9oVXFjSUpaUDc0V3NENU1KN3hGMmxFcHh4YzNCV0pNMWpHcVl6NFk3eWJXdWRaNnFfMGNwV25lSTZVN2VhaHdFV1NSLU9WcWJ5d1pPYTNlVHc?oc=5",
-      "sourceId": "okinawa-times",
-      "sourceName": "沖縄タイムス",
-      "sourceType": "media",
-      "publishedAt": "2026-11-26T17:40:53+09:00",
-      "discoveredAt": "2026-11-29T10:49:02.000119+09:00",
-      "checkedAt": "2026-11-30T11:23:13.451539+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-03T23:59:59+09:00",
-      "category": "news",
-      "localScore": 0,
-      "localEvidence": [],
-      "confidence": 65,
-      "status": "expired",
-      "requiresReview": false,
-      "reviewReasons": [
-        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
-        "石川地区との関連根拠が不足",
-        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "掲載・判断期間を過ぎたため監査記録へ移動"
-      ],
-      "fingerprint": "278ebd22171776bf9d53",
-      "articleFingerprint": "21aa34c35b4aecf1c7be",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [],
-      "duplicateOf": null,
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-11-30T11:23:13.451539+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzWGFFeV9oVXFjSUpaUDc0V3NENU1KN3hGMmxFcHh4YzNCV0pNMWpHcVl6NFk3eWJXdWRaNnFfMGNwV25lSTZVN2VhaHdFV1NSLU9WcWJ5d1pPYTNlVHc?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzWGFFeV9oVXFjSUpaUDc0V3NENU1KN3hGMmxFcHh4YzNCV0pNMWpHcVl6NFk3eWJXdWRaNnFfMGNwV25lSTZVN2VhaHdFV1NSLU9WcWJ5d1pPYTNlVHc",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "relatedCount": 0,
-      "previousStatus": "review"
-    },
-    {
-      "id": "20261126-okinawa-times-ac76836cb6",
-      "title": "沖縄そばやモズク料理など50事業者が出店 うるま市産業まつり、28・29日開催 巨大ガラポン抽選会も - 沖縄タイムス社",
-      "displayTitle": "沖縄そばやモズク料理など50事業者が出店 うるま市産業まつり、28・29日開催 巨大ガラポン抽選会も",
-      "summary": "沖縄そばやモズク料理など50事業者が出店 うるま市産業まつり、28・29日開催 巨大ガラポン抽選会も 沖縄タイムス社",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42SFhSUnpXakRPcUV6T0NDUVFZaUtXOE1FVW5aZHhrY3BKOF9CRFRpYUZJVkFhRTZBVWE1X0lKSWZBTkUwUUpHUk5yYjE5eUxvSmRra1JzN19PMjk3M0E?oc=5",
-      "sourceId": "okinawa-times",
-      "sourceName": "沖縄タイムス",
-      "sourceType": "media",
-      "publishedAt": "2026-11-26T14:56:00+09:00",
-      "discoveredAt": "2026-11-29T10:49:02.000119+09:00",
-      "checkedAt": "2026-11-29T10:49:02.000119+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-03T23:59:59+09:00",
-      "category": "news",
-      "localScore": 0,
-      "localEvidence": [],
-      "confidence": 65,
-      "status": "expired",
-      "requiresReview": false,
-      "reviewReasons": [
-        "うるま市内だが石川地区の根拠が不足",
-        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
-        "石川地区との関連根拠が不足",
-        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "同じ内容の記事1件を代表記事へ統合",
-        "掲載・判断期間を過ぎたため監査記録へ移動"
-      ],
-      "fingerprint": "aa220302cab3d7fe847a",
-      "articleFingerprint": "ac76836cb6df31e2b510",
-      "facilityId": null,
-      "eventMarkers": [
-        "沖縄そばやモズク料理など50事業者が出店うるま市産業まつり2829日開催巨大ガラポン抽選会も"
-      ],
-      "relatedUrls": [],
-      "duplicateOf": null,
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-11-29T10:49:02.000119+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42SFhSUnpXakRPcUV6T0NDUVFZaUtXOE1FVW5aZHhrY3BKOF9CRFRpYUZJVkFhRTZBVWE1X0lKSWZBTkUwUUpHUk5yYjE5eUxvSmRra1JzN19PMjk3M0E?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42SFhSUnpXakRPcUV6T0NDUVFZaUtXOE1FVW5aZHhrY3BKOF9CRFRpYUZJVkFhRTZBVWE1X0lKSWZBTkUwUUpHUk5yYjE5eUxvSmRra1JzN19PMjk3M0E",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "relatedCount": 0,
-      "previousStatus": "review"
-    },
-    {
-      "id": "20261126-okinawa-times-98eea811d7",
-      "title": "【速報版】26年 年間CM露出タレントは「今田 美桜」、起用社数は「川口 春奈」が1位～ビデオリサーチ テレビCMタレントランキング（関東地区）～ - 沖縄タイムス社",
-      "displayTitle": "【速報版】26年 年間CM露出タレントは「今田 美桜」、起用社数は「川口 春奈」が1位~ビデオリサーチ テレビCMタレントランキング(関東地区)~",
-      "summary": "【速報版】26年 年間CM露出タレントは「今田 美桜」、起用社数は「川口 春奈」が1位～ビデオリサーチ テレビCMタレントランキング（関東地区）～ 沖縄タイムス社",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wUlJVczE0U0VZdTFvNC1FX0w0R216MjRwUDlIX09SWkJMYW1vTmd2OUJRcnREUVZsYk1hOVM2UnlWU2lMQjV1aXVhS0RzNlhQUExXbU13UHlNU1NaN3c?oc=5",
-      "sourceId": "okinawa-times",
-      "sourceName": "沖縄タイムス",
-      "sourceType": "media",
-      "publishedAt": "2026-11-26T14:10:00+09:00",
-      "discoveredAt": "2026-11-27T12:26:18.997961+09:00",
-      "checkedAt": "2026-11-27T12:26:18.997961+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-03T23:59:59+09:00",
-      "category": "news",
-      "localScore": 0,
-      "localEvidence": [],
-      "confidence": 65,
-      "status": "expired",
-      "requiresReview": false,
-      "reviewReasons": [
-        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
-        "石川地区との関連根拠が不足",
-        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "掲載・判断期間を過ぎたため監査記録へ移動"
-      ],
-      "fingerprint": "494c41104b61a5ce2f59",
-      "articleFingerprint": "98eea811d7fa3cc8d0b1",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [],
-      "duplicateOf": null,
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-11-27T12:26:18.997961+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wUlJVczE0U0VZdTFvNC1FX0w0R216MjRwUDlIX09SWkJMYW1vTmd2OUJRcnREUVZsYk1hOVM2UnlWU2lMQjV1aXVhS0RzNlhQUExXbU13UHlNU1NaN3c?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wUlJVczE0U0VZdTFvNC1FX0w0R216MjRwUDlIX09SWkJMYW1vTmd2OUJRcnREUVZsYk1hOVM2UnlWU2lMQjV1aXVhS0RzNlhQUExXbU13UHlNU1NaN3c",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "relatedCount": 0,
-      "previousStatus": "review"
-    },
-    {
-      "id": "20261126-okinawa-times-a730c6fdeb",
-      "title": "ＤｅＮＡドラフト２位保西と合意 「球界を代表する選手に」 - 沖縄タイムス社",
-      "displayTitle": "DeNAドラフト2位保西と合意 「球界を代表する選手に」",
-      "summary": "ＤｅＮＡドラフト２位保西と合意 「球界を代表する選手に」 沖縄タイムス社",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LbVp3MW9naXF1aUlURkpVaXZzYWJtRVF3OFA5ZThWdndLWWYxeTdyampRaHB3V3VqWHdQNGtfTWh4eUtzbEp1WmZkaW5nQ3pxaEh0TUV6Njd3d3pCY0E?oc=5",
-      "sourceId": "okinawa-times",
-      "sourceName": "沖縄タイムス",
-      "sourceType": "media",
-      "publishedAt": "2026-11-26T14:07:26+09:00",
-      "discoveredAt": "2026-11-29T10:49:02.000119+09:00",
-      "checkedAt": "2026-11-29T10:49:02.000119+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-03T23:59:59+09:00",
-      "category": "news",
-      "localScore": 0,
-      "localEvidence": [],
-      "confidence": 65,
-      "status": "expired",
-      "requiresReview": false,
-      "reviewReasons": [
-        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
-        "石川地区との関連根拠が不足",
-        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "同じ内容の記事1件を代表記事へ統合",
-        "掲載・判断期間を過ぎたため監査記録へ移動"
-      ],
-      "fingerprint": "9a91aae1891dfa34f0b1",
-      "articleFingerprint": "a730c6fdeb817066dfd7",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [
-        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yUzIyQXpFWUpudGhYMTdrNVotWDVNVmNlQk8wYXpUNkFheXhPX2t1QWx6U3VfT1I3NldUejh5S0dyblpXQTBsR3N5alJFdnJ1em1vTHVfZTlTd2hD?oc=5"
-      ],
-      "duplicateOf": null,
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-11-29T10:49:02.000119+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LbVp3MW9naXF1aUlURkpVaXZzYWJtRVF3OFA5ZThWdndLWWYxeTdyampRaHB3V3VqWHdQNGtfTWh4eUtzbEp1WmZkaW5nQ3pxaEh0TUV6Njd3d3pCY0E?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LbVp3MW9naXF1aUlURkpVaXZzYWJtRVF3OFA5ZThWdndLWWYxeTdyampRaHB3V3VqWHdQNGtfTWh4eUtzbEp1WmZkaW5nQ3pxaEh0TUV6Njd3d3pCY0E",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "relatedCount": 1,
-      "previousStatus": "review"
-    },
-    {
-      "id": "20261126-ryukyu-shimpo-794acd07dd",
-      "title": "ＤｅＮＡドラフト２位保西と合意 「球界を代表する選手に」 - 琉球新報デジタル",
-      "displayTitle": "DeNAドラフト2位保西と合意 「球界を代表する選手に」",
-      "summary": "ＤｅＮＡドラフト２位保西と合意 「球界を代表する選手に」 琉球新報デジタル",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yUzIyQXpFWUpudGhYMTdrNVotWDVNVmNlQk8wYXpUNkFheXhPX2t1QWx6U3VfT1I3NldUejh5S0dyblpXQTBsR3N5alJFdnJ1em1vTHVfZTlTd2hD?oc=5",
-      "sourceId": "ryukyu-shimpo",
-      "sourceName": "琉球新報",
-      "sourceType": "media",
-      "publishedAt": "2026-11-26T14:07:25+09:00",
-      "discoveredAt": "2026-11-27T12:26:18.997961+09:00",
-      "checkedAt": "2026-11-27T12:26:18.997961+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-03T23:59:59+09:00",
-      "category": "news",
-      "localScore": 0,
-      "localEvidence": [],
-      "confidence": 65,
-      "status": "duplicate",
-      "requiresReview": false,
-      "reviewReasons": [
-        "同じ内容として代表記事「DeNAドラフト2位保西と合意 「球界を代表する選手に」」へ統合"
-      ],
-      "fingerprint": "9a91aae1891dfa34f0b1",
-      "articleFingerprint": "794acd07dd346e42e237",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [],
-      "duplicateOf": "20261126-okinawa-times-a730c6fdeb",
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-11-27T12:26:18.997961+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yUzIyQXpFWUpudGhYMTdrNVotWDVNVmNlQk8wYXpUNkFheXhPX2t1QWx6U3VfT1I3NldUejh5S0dyblpXQTBsR3N5alJFdnJ1em1vTHVfZTlTd2hD?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yUzIyQXpFWUpudGhYMTdrNVotWDVNVmNlQk8wYXpUNkFheXhPX2t1QWx6U3VfT1I3NldUejh5S0dyblpXQTBsR3N5alJFdnJ1em1vTHVfZTlTd2hD",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "relatedCount": 0,
-      "previousStatus": "duplicate"
-    },
-    {
-      "id": "20261126-ryukyu-shimpo-7a7b5e3279",
-      "title": "無名塾俳優、来年も公演へ 能登で、４０年以上交流 - 琉球新報デジタル",
-      "displayTitle": "無名塾俳優、来年も公演へ 能登で、40年以上交流",
-      "summary": "無名塾俳優、来年も公演へ 能登で、４０年以上交流 琉球新報デジタル",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuM01vNmR0U3k3al9SeE5zel8tMjlKYUVIQTFManFEQXNiMzNnWEZQWmFwYXo1X2RIZGMxS2V4eHA5cU9ZYnpOTUZxaUdCMUZSY0ptV3VCWDBEV2Ix?oc=5",
-      "sourceId": "ryukyu-shimpo",
-      "sourceName": "琉球新報",
-      "sourceType": "media",
-      "publishedAt": "2026-11-26T13:21:27+09:00",
-      "discoveredAt": "2026-11-27T12:26:18.997961+09:00",
-      "checkedAt": "2026-11-29T10:49:02.000119+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-03T23:59:59+09:00",
-      "category": "news",
-      "localScore": 0,
-      "localEvidence": [],
-      "confidence": 65,
-      "status": "expired",
-      "requiresReview": false,
-      "reviewReasons": [
-        "対象外地域との一致を検出",
-        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
-        "石川地区との関連根拠が不足",
-        "石川地区との関連根拠が基準未満のため自動除外",
-        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "掲載・判断期間を過ぎたため監査記録へ移動"
-      ],
-      "fingerprint": "488972adb3513ff93119",
-      "articleFingerprint": "7a7b5e3279184470ee05",
-      "facilityId": null,
-      "eventMarkers": [
-        "無名塾俳優来年も公演へ能登で40年以上交流"
-      ],
-      "relatedUrls": [],
-      "duplicateOf": null,
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-11-29T10:49:02.000119+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuM01vNmR0U3k3al9SeE5zel8tMjlKYUVIQTFManFEQXNiMzNnWEZQWmFwYXo1X2RIZGMxS2V4eHA5cU9ZYnpOTUZxaUdCMUZSY0ptV3VCWDBEV2Ix?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuM01vNmR0U3k3al9SeE5zel8tMjlKYUVIQTFManFEQXNiMzNnWEZQWmFwYXo1X2RIZGMxS2V4eHA5cU9ZYnpOTUZxaUdCMUZSY0ptV3VCWDBEV2Ix",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "relatedCount": 0,
-      "previousStatus": "rejected"
-    },
-    {
-      "id": "20261126-okinawa-times-beb3cffa50",
-      "title": "定数削減法案、採決折り合わず 与野党、３０日の質疑のみ合意 - 沖縄タイムス社",
-      "displayTitle": "定数削減法案、採決折り合わず 与野党、30日の質疑のみ合意",
-      "summary": "定数削減法案、採決折り合わず 与野党、３０日の質疑のみ合意 沖縄タイムス社",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05SWtXWUFIVWo4NWZXT2Rzd0hoWGdrdHpmS1l3anFKZlRfU1BadmRfMmRWWkpMSFRNWkhndUJhcEthTjNhelNQUVFBUHZaNURpUG90TVFsZU1FOVd6Y0E?oc=5",
-      "sourceId": "okinawa-times",
-      "sourceName": "沖縄タイムス",
-      "sourceType": "media",
-      "publishedAt": "2026-11-26T11:58:25+09:00",
-      "discoveredAt": "2026-11-26T12:20:26.942440+09:00",
-      "checkedAt": "2026-11-30T11:23:13.451539+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-03T23:59:59+09:00",
-      "category": "news",
-      "localScore": 0,
-      "localEvidence": [],
-      "confidence": 65,
-      "status": "expired",
-      "requiresReview": false,
-      "reviewReasons": [
-        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
-        "石川地区との関連根拠が不足",
-        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "記事本文を確認できないため自動掲載・自動除外せず判断保留",
-        "掲載・判断期間を過ぎたため監査記録へ移動"
-      ],
-      "fingerprint": "f298bfdb86c5be587e62",
-      "articleFingerprint": "beb3cffa504bf79a9383",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [],
-      "duplicateOf": null,
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-11-30T11:23:13.451539+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05SWtXWUFIVWo4NWZXT2Rzd0hoWGdrdHpmS1l3anFKZlRfU1BadmRfMmRWWkpMSFRNWkhndUJhcEthTjNhelNQUVFBUHZaNURpUG90TVFsZU1FOVd6Y0E?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05SWtXWUFIVWo4NWZXT2Rzd0hoWGdrdHpmS1l3anFKZlRfU1BadmRfMmRWWkpMSFRNWkhndUJhcEthTjNhelNQUVFBUHZaNURpUG90TVFsZU1FOVd6Y0E",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "relatedCount": 0,
-      "previousStatus": "review"
-    },
-    {
-      "id": "20261126-okinawa-times-6dcb50c099",
-      "title": "石川佳純さんが全農エネルギーを訪問 - 沖縄タイムス社",
-      "displayTitle": "石川佳純さんが全農エネルギーを訪問",
-      "summary": "石川佳純さんが全農エネルギーを訪問 沖縄タイムス社",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tM3hxUXNaUFBXSWVsV3dLVlVFa2FNdW5HejNnWTFNOVVObTl0RWFrd0FsQ2ljX0toakw2Z1RlUFk0NXlQNTV1RkJrZ1hUOE1uSUhjOWpQTkdPb0dSNmc?oc=5",
-      "sourceId": "okinawa-times",
-      "sourceName": "沖縄タイムス",
-      "sourceType": "media",
-      "publishedAt": "2026-11-26T10:00:00+09:00",
-      "discoveredAt": "2026-11-26T12:20:26.942440+09:00",
-      "checkedAt": "2026-11-27T12:26:18.997961+09:00",
-      "eventStartsAt": null,
-      "eventEndsAt": null,
-      "expiresAt": "2026-12-03T23:59:59+09:00",
-      "category": "news",
-      "localScore": 0,
-      "localEvidence": [
-        "石川"
-      ],
-      "confidence": 65,
-      "status": "expired",
-      "requiresReview": false,
-      "reviewReasons": [
-        "人名の「石川」との一致を検出",
-        "Googleニュース経由のため配信元記事を確認できるリンクを使用",
-        "石川地区との関連根拠が不足",
-        "石川地区との関連根拠が基準未満のため自動除外",
-        "リンク先本文を取得できず: 記事本文の主要部分を抽出できない",
-        "掲載・判断期間を過ぎたため監査記録へ移動"
-      ],
-      "fingerprint": "bc31cc174e78eb90dfff",
-      "articleFingerprint": "6dcb50c099c28851e90d",
-      "facilityId": null,
-      "eventMarkers": [],
-      "relatedUrls": [],
-      "duplicateOf": null,
-      "contentCheck": {
-        "status": "unavailable",
-        "checkedAt": "2026-11-27T12:26:18.997961+09:00",
-        "requestedUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tM3hxUXNaUFBXSWVsV3dLVlVFa2FNdW5HejNnWTFNOVVObTl0RWFrd0FsQ2ljX0toakw2Z1RlUFk0NXlQNTV1RkJrZ1hUOE1uSUhjOWpQTkdPb0dSNmc?oc=5",
-        "finalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tM3hxUXNaUFBXSWVsV3dLVlVFa2FNdW5HejNnWTFNOVVObTl0RWFrd0FsQ2ljX0toakw2Z1RlUFk0NXlQNTV1RkJrZ1hUOE1uSUhjOWpQTkdPb0dSNmc",
-        "pageTitle": "",
-        "matchedFacilities": [],
-        "organizer": "",
-        "error": "記事本文の主要部分を抽出できない",
-        "eventStartsAt": null,
-        "eventEndsAt": null,
-        "venue": ""
-      },
-      "relatedCount": 0,
-      "previousStatus": "rejected"
     },
     {
       "id": "20261114-uruma-official-bullfighting-8a8f8342fa",
